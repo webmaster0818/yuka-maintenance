@@ -114,6 +114,7 @@ export default function HeaterHotCarpetFloorPage() {
           { href: "/maker/woodone/", label: "ウッドワンの床材のお手入れ" },
           { href: "/maker/sangetsu/", label: "サンゲツの床材のお手入れ" },
           { href: "/trouble/floor-squeak/", label: "フローリングの床鳴り・すき間" },
+          { href: "/trouble/floor-crack/", label: "フローリングの表面にひび割れが出た" },
         ]}
         sources={[
           { label: "パナソニック「床への気配り」（木質床材・フローリングのお手入れ）", href: "https://sumai.panasonic.jp/support/care/floor/02/", checked: CHECKED },
