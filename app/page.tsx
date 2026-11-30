@@ -132,6 +132,9 @@ function Hero() {
 }
 
 /* ─── Trust Badges（数値はサイト内のデータから数えた値） ─── */
+// 件数はビルド時にデータから数えるため、注記の日付もビルド日（日本時間）を自動で出す
+const COUNTED_AT = new Intl.DateTimeFormat("ja-JP", { timeZone: "Asia/Tokyo", year: "numeric", month: "long", day: "numeric" }).format(new Date());
+
 function TrustBadges() {
   const badges: { k: string; v: string; u: string; desc: string }[] = [
     { k: "掲載業者", v: String(companies.length), u: "社", desc: "公式情報をもとに比較" },
@@ -159,7 +162,7 @@ function TrustBadges() {
         </dl>
       </div>
       <p className="yk-container pb-3 text-[11px] leading-relaxed text-[color:var(--yk-muted)]">
-        ※ 掲載業者数・エリア別ページ数・床種別ガイド数は、当サイトの掲載ページを数えた値です（2026年11月4日時点）。写真はイメージです（Unsplash・撮影 Toon Lambrechts）。
+        ※ 掲載業者数・エリア別ページ数・床種別ガイド数は、当サイトの掲載ページを数えた値です（{COUNTED_AT}時点）。写真はイメージです（Unsplash・撮影 Toon Lambrechts）。
       </p>
     </section>
   );
