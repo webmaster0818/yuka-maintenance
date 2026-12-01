@@ -132,6 +132,7 @@ export default function CarpetCleaningPage() {
           { href: "/know/floor-cleaning-menu/", label: "床クリーニングの作業内容" },
           { href: "/know/wax-price-official/", label: "ワックスがけ料金の比較" },
           { href: "/facility/office/", label: "オフィスの床清掃" },
+          { href: "/trouble/carpet-stain/", label: "カーペットのシミ・汚れの落とし方" },
         ]}
         sources={[
           { label: "ダスキン「カーペットクリーニング」", href: "https://www.duskin.jp/servicemaster/spot/sm000040/", checked: "2026年11月1日" },

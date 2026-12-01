@@ -369,6 +369,7 @@ export default function FloorSymptomsPage() {
               { href: "/trouble/mat-rubber-discoloration/", label: "マットやゴムの跡で床が変色した（ゴム汚染）" },
               { href: "/trouble/floor-tape-damage/", label: "床に貼ったテープをはがしたら表面が傷んだ・跡が残った" },
               { href: "/trouble/floor-crack/", label: "フローリングの表面にひび割れが出た" },
+              { href: "/trouble/carpet-stain/", label: "カーペットにシミ・汚れが付いた" },
             ].map((l) => (
               <Link
                 key={l.href}
