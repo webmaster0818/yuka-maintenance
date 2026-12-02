@@ -40,14 +40,17 @@ export default function HospitalCareFacilityPage() {
         lead={
           <>
             <p className="mb-3">
-              病院・高齢者施設では、<strong>手指消毒のアルコールが床に落ちて、ワックスの表面が白くなる（白化）</strong>ことがあります。ワックスメーカーのリンレイは、白化を修復する製品や、アルコールで白くなりにくいワックス・コーティング剤を病院向けに案内しています。
+              手指消毒のアルコール（エタノール）で床が白くなるのは、<strong>樹脂床ワックスの表面の皮膜が白くなる「白化」</strong>です。ワックスメーカーのリンレイは、白化した箇所に1〜2プッシュ噴霧して乾燥させる修復剤（クリア リコーティング）や、アルコールで白くなりにくいコーティング剤を、病院や商業施設向けに案内しています。
+            </p>
+            <p className="mb-3">
+              ガラスフロアコーティングについては、クリーンエクスプレスが、ガラス成分で形成された塗膜は消毒用アルコールや次亜塩素酸水では溶けることがないと公式サイトに記載しています（いずれも2026年12月2日確認）。
             </p>
             <p>
               また、通路・病室・食堂は塩ビシート、汚物処理室や浴室はタイルというように、場所によって床材が変わります。業者に依頼する前に、場所ごとの床材と、作業できる時間帯を整理しておくと見積もりがそろいやすくなります。
             </p>
           </>
         }
-        notice="このページは、リンレイの業務用製品情報（施設・使用場所から製品を探す、各製品ページ）と、当サイト掲載社の公式サイト（いずれも2026年11月1日確認）をもとにしています。製品名は施設で使われる例として挙げたもので、使用する製品は依頼先が床材と状態を見て選びます。"
+        notice="このページは、リンレイの業務用製品情報（施設・使用場所から製品を探す、各製品ページ）と、当サイト掲載社の公式サイト（いずれも2026年11月1日確認。冒頭の白化とガラスフロアコーティングの記述は2026年12月2日に再確認）をもとにしています。製品名は施設で使われる例として挙げたもので、使用する製品は依頼先が床材と状態を見て選びます。"
         sections={[
           {
             heading: "場所ごとの床材（リンレイの分類）",
@@ -130,10 +133,10 @@ export default function HospitalCareFacilityPage() {
         ]}
         sources={[
           { label: "リンレイ「病院・高齢者施設」（施設・使用場所から製品を探す）", href: "https://www.rinrei.co.jp/prouse/use_facility/hospital/", checked: "2026年11月1日" },
-          { label: "リンレイ「アルコール消毒剤で白くなった床ワックスの修復剤 クリア リコーティング」", href: "https://www.rinrei.co.jp/prouse/pro_care/floor_wax/flooring_special/clear_recoating.html", checked: "2026年11月1日" },
+          { label: "リンレイ「アルコール消毒剤で白くなった床ワックスの修復剤 クリア リコーティング」", href: "https://www.rinrei.co.jp/prouse/pro_care/floor_wax/flooring_special/clear_recoating.html", checked: "2026年12月2日" },
           { label: "リンレイ「NEW アルテクト速乾」", href: "https://www.rinrei.co.jp/prouse/pro_care/floor_wax/hospital_maintenance/new_altect_sokkan.html", checked: "2026年11月1日" },
-          { label: "リンレイ「FPC プロテクションコートtype A」", href: "https://www.rinrei.co.jp/prouse/pro_care/floor_coat/fpc/fpc_protection_coat_type_a.html", checked: "2026年11月1日" },
-          { label: "クリーンエクスプレス「ガラスフロアコーティング」", href: "https://www.cleanexpress.co.jp/glassfloorcoating/", checked: "2026年11月1日" },
+          { label: "リンレイ「FPC プロテクションコートtype A」", href: "https://www.rinrei.co.jp/prouse/pro_care/floor_coat/fpc/fpc_protection_coat_type_a.html", checked: "2026年12月2日" },
+          { label: "クリーンエクスプレス「ガラスフロアコーティング」", href: "https://www.cleanexpress.co.jp/glassfloorcoating/", checked: "2026年12月2日" },
           { label: "クリーンエクスプレス「プレミアムガラスフロアコーティング」", href: "https://www.cleanexpress.co.jp/premiumglassfloorcoating/", checked: "2026年11月1日" },
           { label: "エコプロコート「国内トップクラスの品質と実績」", href: "https://www.ecoprocoat.co.jp/about/?id=quality-guarantee", checked: "2026年11月1日" },
           { label: "ワクスクリーン「床面清掃」", href: "https://waksclean.jp/hojin/regular_cleaning-floor/", checked: "2026年11月1日" },
