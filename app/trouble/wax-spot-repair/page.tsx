@@ -40,14 +40,14 @@ export default function WaxSpotRepairPage() {
         lead={
           <>
             <p className="mb-3">
-              足跡・髪の毛・シミは、その部分だけ<strong>マスキングテープで囲み、ワックスを一度はがしてから塗り直す</strong>のがリンレイの案内です。
+              ワックスに付いた足跡・髪の毛・シミは、その部分を<strong>マスキングテープで囲んで養生し、「オール床クリーナー」か「ワックスはがし上手」で一度ワックスをはがしてから塗り直す</strong>のがリンレイの案内です。
             </p>
             <p>
-              上から塗り重ねても跡は消えません。こぼして固まったワックスは、消毒用アルコールで溶かして除去するとしています。
+              「ワックスはがし上手」は1㎡当たり約50mLを塗り広げて1〜2分置き、こすり落としたあと3回以上水拭きして洗剤分を取ります。こぼして固まったワックスは、消毒用アルコールで溶かして除去するとしています（その部分に塗られたワックスも一緒にはがれます）。
             </p>
           </>
         }
-        notice="このページはリンレイ公式の「ワックス製品について」のよくある質問と製品ページ（いずれも2026年11月3日確認）をもとにしています。"
+        notice="このページはリンレイ公式の「ワックス製品について」のよくある質問と製品ページ（いずれも2026年12月6日確認）をもとにしています。"
         sections={[
           {
             heading: "症状と対処（リンレイの案内）",
@@ -109,9 +109,9 @@ export default function WaxSpotRepairPage() {
           { href: "/maker/noda/", label: "ノダの床材のお手入れ" },
         ]}
         sources={[
-          { label: "株式会社リンレイ「ワックス製品について」のよくある質問", href: "https://www.rinrei.co.jp/home_care/question/", checked: "2026年11月3日" },
-          { label: "株式会社リンレイ「ワックスはがし上手」", href: "https://www.rinrei.co.jp/home_care/wax/06/hagashi_jouzu.html", checked: "2026年11月3日" },
-          { label: "株式会社リンレイ「オール床クリーナー」", href: "https://www.rinrei.co.jp/home_care/wax/06/allyukacleaner.html", checked: "2026年11月3日" },
+          { label: "株式会社リンレイ「ワックス製品について」のよくある質問", href: "https://www.rinrei.co.jp/home_care/question/", checked: "2026年12月6日" },
+          { label: "株式会社リンレイ「ワックスはがし上手」", href: "https://www.rinrei.co.jp/home_care/wax/06/hagashi_jouzu.html", checked: "2026年12月6日" },
+          { label: "株式会社リンレイ「オール床クリーナー」", href: "https://www.rinrei.co.jp/home_care/wax/06/allyukacleaner.html", checked: "2026年12月6日" },
           { label: "株式会社ノダ「床材についてのよくあるご質問」", href: "https://www.noda-co.jp/support/faq/floor/", checked: "2026年11月3日" },
           { label: "ウッドワン「木質床材お手入れマニュアル」（床材全般・PDF）", href: "https://www.woodone.co.jp/static/digitalcatalog/pdf/461_F-AL.pdf", checked: "2026年11月3日" },
         ]}
