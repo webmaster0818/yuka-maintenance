@@ -40,14 +40,21 @@ export default function SchoolNurseryPage() {
         lead={
           <>
             <p className="mb-3">
-              学校や保育園の床は、<strong>教室は木質パネル、廊下は塩ビシート、図書室はカーペット</strong>というように、場所で床材が変わります。ワックスメーカーのリンレイは、ビニル床と木床の教室それぞれについて、樹脂ワックスを塗る手順を公開しています。
+              保育園・幼稚園・学校の床メンテナンスは、場所ごとに床材が違うため、<strong>まず床材を確かめてから手入れの方法を選びます</strong>。
+              ワックスメーカーのリンレイは「学校・幼保育園・学習塾」のページで、<strong>教室は木質パネル、廊下は塩ビシート、図書室はカーペット</strong>と使用場所ごとに床材を分け、
+              教室に初めて樹脂ワックスを塗るときの手順書（<strong>洗浄・水拭き・乾燥のあと樹脂ワックスを2回塗る</strong>）を公開しています。
+            </p>
+            <p className="mb-3">
+              手順書では、水拭きはビニル床の教室で2回、木床の教室で3回、そのあと30分以上乾燥させ、樹脂ワックスは一教室当り1Lが目安で2回塗ります。
+              手順書には「この作業は大人が行ってください」との注記があります。
             </p>
             <p>
-              木の床は、表面の仕上げによって樹脂ワックスを塗れない場合があります。傷やささくれが目立つ木の床は、研磨して塗り直す「再生」という選択肢もあります。
+              木の床は、表面の仕上げを先に確かめます。リンレイは、油加工された木床やロウを主成分としたワックスが塗られた木床には樹脂ワックスを塗ることはできないとしています。
+              傷やささくれが目立つ木の床は、研磨と再塗装で張り替えずに再生する方法もあり、オスモ＆エーデルは土日・休園日に施工できると案内しています。
             </p>
           </>
         }
-        notice="このページは、リンレイの業務用サイト「学校・幼保育園・学習塾」「学校清掃のポイント」と手順書（PDF）、オスモ＆エーデル、当サイト掲載社の公式サイト（いずれも2026年11月1日確認）をもとにしています。"
+        notice="このページは、リンレイの業務用サイト「学校・幼保育園・学習塾」「学校清掃のポイント」と手順書（PDF）、オスモ＆エーデル（いずれも2026年12月7日確認）、当サイト掲載社の公式サイト（2026年11月1日確認）をもとにしています。"
         sections={[
           {
             heading: "場所ごとの床材（リンレイの分類）",
@@ -142,11 +149,11 @@ export default function SchoolNurseryPage() {
           { href: "/company/fsscoat/", label: "FSSCOAT" },
         ]}
         sources={[
-          { label: "リンレイ「学校・幼保育園・学習塾」（施設・使用場所から製品を探す）", href: "https://www.rinrei.co.jp/prouse/use_facility/school/", checked: "2026年11月1日" },
-          { label: "リンレイ「学校清掃のポイント」", href: "https://www.rinrei.co.jp/prouse/virtual_maintenance_labo/school_cleaning_point/", checked: "2026年11月1日" },
-          { label: "リンレイ「【ビニル床教室のそうじ】初めての樹脂ワックス塗布」（PDF）", href: "https://www.rinrei.co.jp/prouse_dl/virtual_maintenance_labo/school_cleaning_point/school_point_3.pdf", checked: "2026年11月1日" },
-          { label: "リンレイ「【木床教室のそうじ】初めての樹脂ワックス塗布」（PDF）", href: "https://www.rinrei.co.jp/prouse_dl/virtual_maintenance_labo/school_cleaning_point/school_point_4.pdf", checked: "2026年11月1日" },
-          { label: "オスモ＆エーデル「学校・幼稚園の木製フローリング再生」", href: "https://osmo-edel.jp/lp/flooring-repair/", checked: "2026年11月1日" },
+          { label: "リンレイ「学校・幼保育園・学習塾」（施設・使用場所から製品を探す）", href: "https://www.rinrei.co.jp/prouse/use_facility/school/", checked: "2026年12月7日" },
+          { label: "リンレイ「学校清掃のポイント」", href: "https://www.rinrei.co.jp/prouse/virtual_maintenance_labo/school_cleaning_point/", checked: "2026年12月7日" },
+          { label: "リンレイ「【ビニル床教室のそうじ】初めての樹脂ワックス塗布」（PDF）", href: "https://www.rinrei.co.jp/prouse_dl/virtual_maintenance_labo/school_cleaning_point/school_point_3.pdf", checked: "2026年12月7日" },
+          { label: "リンレイ「【木床教室のそうじ】初めての樹脂ワックス塗布」（PDF）", href: "https://www.rinrei.co.jp/prouse_dl/virtual_maintenance_labo/school_cleaning_point/school_point_4.pdf", checked: "2026年12月7日" },
+          { label: "オスモ＆エーデル「学校・幼稚園の木製フローリング再生」", href: "https://osmo-edel.jp/lp/flooring-repair/", checked: "2026年12月7日" },
           { label: "FSSCOAT「UVコーティング｜UV-SCOAT」", href: "https://www.professional-coating-bsl.co.jp/floor_uvscoat.html", checked: "2026年11月1日" },
           { label: "エコプロコート「国内トップクラスの品質と実績」", href: "https://www.ecoprocoat.co.jp/about/?id=quality-guarantee", checked: "2026年11月1日" },
         ]}
