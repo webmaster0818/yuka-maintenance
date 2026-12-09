@@ -71,10 +71,10 @@ const faqs = [
 ];
 
 const sources = [
-  { label: "消費者庁「雑貨工業品品質表示規程（三十 住宅用又は家具用のワックス）」", href: "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_07/item_030.html", checked: "2026年11月13日" },
-  { label: "パナソニック「木質床材・フローリングのお手入れ（お掃除）」", href: "https://sumai.panasonic.jp/support/care/floor/01/", checked: "2026年11月13日" },
+  { label: "消費者庁「雑貨工業品品質表示規程（三十 住宅用又は家具用のワックス）」", href: "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_07/item_030.html", checked: "2026年12月9日" },
+  { label: "パナソニック「木質床材・フローリングのお手入れ（お掃除）」", href: "https://sumai.panasonic.jp/support/care/floor/01/", checked: "2026年12月9日" },
   { label: "東リ 床材FAQ「複層ビニル床タイルのメンテナンスでは、ワックスが必要でしょうか」", href: "https://www.toli.co.jp/faq/floor/32.html", checked: "2026年11月13日" },
-  { label: "株式会社リンレイ「オール」", href: "https://www.rinrei.co.jp/home_care/wax/02/all.html", checked: "2026年11月13日" },
+  { label: "株式会社リンレイ「オール」", href: "https://www.rinrei.co.jp/home_care/wax/02/all.html", checked: "2026年12月9日" },
 ];
 
 const faqLd = {
@@ -100,6 +100,15 @@ export default function WaxTypesPage() {
             フローリングワックスの違い｜水性（樹脂系）・乳化性・油性の見分け方と選び方
           </h1>
           <div className="bg-[#FFFBEB] border border-[#F0ECE8] rounded-lg px-4 py-3 mb-4">
+            <p className="font-bold text-[#1C1917] mb-1">フローリングワックスの違い（水性・乳化性・油性と「樹脂系」）</p>
+            <p className="text-sm text-[#57534E] leading-relaxed mb-2">
+              容器の「種類」は、ろう・油脂・合成樹脂などの成分を何に溶かしているかで3つに分かれます。
+              水に溶かしたり乳化させたりしたものが「水性」、有機溶剤とともに水に乳化したものが「乳化性」、そのどちらにも当たらないものが「油性」です（消費者庁「雑貨工業品品質表示規程」）。
+            </p>
+            <p className="text-sm text-[#57534E] leading-relaxed mb-3">
+              「水性ワックス」と「樹脂ワックス」は、別の観点の呼び方です。「水性」は溶かし方の区分で、「樹脂系」は主成分が合成樹脂であることを示し、同規程は合成樹脂が主成分のものに、種類の後ろに括弧書きで「樹脂系」と表示するよう定めています。
+              「水性（樹脂系）」と表示されたワックスは、水性で、かつ主成分が合成樹脂のワックスです。
+            </p>
             <p className="font-bold text-[#1C1917] mb-1">水性樹脂ワックスとは</p>
             <p className="text-sm text-[#57534E] leading-relaxed mb-2">
               合成樹脂を主成分とし、水に溶かしたり乳化させたりしたワックスです。
