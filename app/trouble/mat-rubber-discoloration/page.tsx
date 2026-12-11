@@ -23,7 +23,7 @@ const faqs = [
     a:
       "東リは、ゴム製品を使用する場合は床材との間に紙や布などを一枚挟むよう案内しています。" +
       "サンゲツは家庭用フロアタイルについて、ゴム製品に含まれる老化防止剤などで変退色する可能性があるとして、" +
-      "使用を避けるか、床に直接ふれないようにするよう案内しています。",
+      "使用を避けるか、当て板の使用や、アルミ製・ポリエステル製のシートなどを敷いて、タイルに直接触れさせないよう案内しています。",
   },
 ];
 
@@ -61,11 +61,11 @@ export default function MatRubberDiscolorationPage() {
               フローリングでも、永大産業（EIDAI）は滑り止め加工のマット等の裏面材の成分が溶け出して表面に付着し、
               <strong>着色や変色、艶ムラ、表面破損</strong>を起こす恐れがあるとしています。
               LIXILも、ゴム製の保護材は種類によって表面に色移りする場合があり、浸透して色移りすると除去できないとしています。
-              これから防ぐには、ゴム製品と床の間に紙や布を一枚挟む（東リ）、床に直接ふれないようにする（サンゲツ）のが各社の案内です。
+              これから防ぐには、ゴム製品と床の間に紙や布を一枚挟む（東リ）、当て板やアルミ製・ポリエステル製のシートなどを敷いて直接触れさせない（サンゲツ・家庭用フロアタイル）のが各社の案内です。
             </p>
           </>
         }
-        notice={`このページは東リの床材FAQ、サンゲツのフロアタイルの使用上の注意、永大産業（EIDAI）「木質フローリング快適生活マニュアル」、パナソニックの木質床材のお手入れ情報、LIXILの床材取扱い説明書（いずれも${CHECKED}確認）をもとにしています。床材の品番によって注意事項は異なります。`}
+        notice={`このページは東リの床材FAQ、サンゲツのフロアタイルの使用上の注意、永大産業（EIDAI）「木質フローリング快適生活マニュアル」、パナソニックの木質床材のお手入れ情報、LIXILの床材取扱い説明書（サンゲツは2026年11月版を2026年12月11日、ほかは${CHECKED}確認）をもとにしています。床材の品番によって注意事項は異なります。`}
         sections={[
           {
             heading: "床材ごとのメーカーの説明",
@@ -116,7 +116,7 @@ export default function MatRubberDiscolorationPage() {
               },
               {
                 title: "ゴム製品と床の間に一枚挟む",
-                body: "東リは、ゴム製品を使う場合は床材との間に紙や布などを一枚挟むよう案内しています。サンゲツは、使用を避けるか、床に直接ふれないようにするよう案内しています。",
+                body: "東リは、ゴム製品を使う場合は床材との間に紙や布などを一枚挟むよう案内しています。サンゲツは家庭用フロアタイルについて、使用を避けるか、当て板の使用や、アルミ製・ポリエステル製のシートなどを敷いて、タイルに直接触れさせないよう案内しています。",
               },
               {
                 title: "変色が広い・張り替えを考えるときは施工した会社に相談する",
@@ -156,7 +156,7 @@ export default function MatRubberDiscolorationPage() {
         ]}
         sources={[
           { label: "東リ 床材FAQ「クッションフロアが変色したときの対応策は？」", href: "https://www.toli.co.jp/faq/floor/13.html", checked: CHECKED },
-          { label: "サンゲツ「ご家庭でのフロアタイルの『お手入れ方法』と『使用上のご注意』」（PDF）", href: "https://contents.sangetsu.co.jp/doc/technical-data/%E3%83%95%E3%83%AD%E3%82%A2%E3%82%BF%E3%82%A4%E3%83%AB_%E3%81%94%E5%AE%B6%E5%BA%AD%E3%81%A7%E3%81%AE%E3%81%94%E4%BD%BF%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F.pdf", checked: CHECKED },
+          { label: "サンゲツ「ご家庭でのフロアタイルの『お手入れ方法』と『使用上のご注意』」（PDF・2026年11月版）", href: "https://contents.sangetsu.co.jp/doc/technical-data/%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9_%E3%83%95%E3%83%AD%E3%82%A2%E3%82%BF%E3%82%A4%E3%83%AB_%E3%81%94%E5%AE%B6%E5%BA%AD%E3%81%A7%E3%81%AE%E3%81%94%E4%BD%BF%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F_2611.pdf", checked: "2026年12月11日" },
           { label: "永大産業（EIDAI）「木質フローリング快適生活マニュアル」（PDF）", href: "https://www.eidai.com/contact/oteire/pdf/K1892609.pdf", checked: CHECKED },
           { label: "パナソニック「床への気配り｜木質床材・フローリングのお手入れ」", href: "https://sumai.panasonic.jp/support/care/floor/02/", checked: CHECKED },
           { label: "LIXIL「床材 取扱い説明書」MAP-6（PDF）", href: "https://assets.lixil.com/content/dam/lixil-assets/manual/oldmpi/2020/MDD_871180.pdf", checked: CHECKED },
