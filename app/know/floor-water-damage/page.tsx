@@ -48,7 +48,7 @@ export default function FloorWaterDamagePage() {
             </p>
           </>
         }
-        notice={`このページはEIDAI・パナソニック・朝日ウッドテック・ウッドワン・ノダ・サンゲツの公式のお手入れの案内（いずれも${CHECKED}確認）をもとにしています。`}
+        notice={`このページはEIDAI・パナソニック・朝日ウッドテック・ウッドワン・ノダ・サンゲツの公式のお手入れの案内（サンゲツは2026年11月版を2026年12月12日、ほかは${CHECKED}確認）をもとにしています。`}
         sections={[
           {
             heading: "水がかかる場面と対策",
@@ -113,7 +113,7 @@ export default function FloorWaterDamagePage() {
           { label: "朝日ウッドテック「生活される上でのご注意」", href: "https://www.woodtec.co.jp/maintenance/index05/", checked: CHECKED },
           { label: "ウッドワン「木質床材お手入れマニュアル」（床材全般・PDF）", href: "https://www.woodone.co.jp/static/digitalcatalog/pdf/461_F-AL.pdf", checked: CHECKED },
           { label: "株式会社ノダ「床材についてのよくあるご質問」", href: "https://www.noda-co.jp/support/faq/floor/", checked: CHECKED },
-          { label: "サンゲツ「ご家庭でのフロアタイルの『お手入れ方法』と『使用上のご注意』」（PDF）", href: "https://contents.sangetsu.co.jp/doc/technical-data/%E3%83%95%E3%83%AD%E3%82%A2%E3%82%BF%E3%82%A4%E3%83%AB_%E3%81%94%E5%AE%B6%E5%BA%AD%E3%81%A7%E3%81%AE%E3%81%94%E4%BD%BF%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F.pdf", checked: CHECKED },
+          { label: "サンゲツ「ご家庭でのフロアタイルの『お手入れ方法』と『使用上のご注意』」（PDF・2026年11月版）", href: "https://contents.sangetsu.co.jp/doc/technical-data/%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9_%E3%83%95%E3%83%AD%E3%82%A2%E3%82%BF%E3%82%A4%E3%83%AB_%E3%81%94%E5%AE%B6%E5%BA%AD%E3%81%A7%E3%81%AE%E3%81%94%E4%BD%BF%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F_2611.pdf", checked: "2026年12月12日" },
         ]}
       />
     </>

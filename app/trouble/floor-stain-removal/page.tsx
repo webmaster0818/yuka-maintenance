@@ -49,7 +49,7 @@ export default function FloorStainRemovalPage() {
             </p>
           </>
         }
-        notice={`このページはEIDAI・朝日ウッドテック・DAIKEN・パナソニック・ウッドワン・ノダ・東リ・サンゲツ・リンレイの公式のお手入れの案内（いずれも${CHECKED}確認）をもとにしています。`}
+        notice={`このページはEIDAI・朝日ウッドテック・DAIKEN・パナソニック・ウッドワン・ノダ・東リ・サンゲツ・リンレイの公式のお手入れの案内（サンゲツは2026年11月版を2026年12月12日、ほかは${CHECKED}確認）をもとにしています。`}
         sections={[
           {
             heading: "汚れの種類別の落とし方",
@@ -92,7 +92,7 @@ export default function FloorStainRemovalPage() {
             heading: "クッションフロア・フロアタイルの場合",
             list: [
               "東リは、調理などで飛び散った油が残って床がべたべたするときは、お湯に中性洗剤を溶かし、雑巾を固く絞って拭くよう案内しています。こびりついた汚れには、プラスチック床用・ビニル床用などと表示のある床用クリーナーや家庭用洗剤を希釈して使い、後で洗剤分を拭き取るとしています。",
-              "サンゲツは家庭用フロアタイルについて、インクやソース、化学薬品などをこぼしたときはすぐに濡れたぞうきんで拭き取るよう案内しています。",
+              "サンゲツは家庭用フロアタイルについて、しつこい汚れは中性洗剤で洗浄して固く絞ったモップなどで水拭きするよう案内しています。ワックスをかけないで使う場合、表面の凹凸（エンボス）の谷間に入り込んで雑巾などで取りにくい汚れは、やわらかい歯ブラシで除去するとしています（2026年11月版の資料）。",
               "ゴム製品が原因の黄色や濃い茶色の変色（ゴム汚染）は、一旦変色すると除去できないと東リは説明しています。",
             ],
           },
@@ -124,7 +124,7 @@ export default function FloorStainRemovalPage() {
           { label: "株式会社ノダ「床材についてのよくあるご質問」", href: "https://www.noda-co.jp/support/faq/floor/", checked: CHECKED },
           { label: "リンレイ「よくあるご質問」（家庭用ワックス）", href: "https://www.rinrei.co.jp/home_care/question/", checked: CHECKED },
           { label: "東リ 床材FAQ「クッションフロアのお手入れ方法について」", href: "https://www.toli.co.jp/faq/floor/11.html", checked: CHECKED },
-          { label: "サンゲツ「ご家庭でのフロアタイルの『お手入れ方法』と『使用上のご注意』」（PDF）", href: "https://contents.sangetsu.co.jp/doc/technical-data/%E3%83%95%E3%83%AD%E3%82%A2%E3%82%BF%E3%82%A4%E3%83%AB_%E3%81%94%E5%AE%B6%E5%BA%AD%E3%81%A7%E3%81%AE%E3%81%94%E4%BD%BF%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F.pdf", checked: CHECKED },
+          { label: "サンゲツ「ご家庭でのフロアタイルの『お手入れ方法』と『使用上のご注意』」（PDF・2026年11月版）", href: "https://contents.sangetsu.co.jp/doc/technical-data/%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9_%E3%83%95%E3%83%AD%E3%82%A2%E3%82%BF%E3%82%A4%E3%83%AB_%E3%81%94%E5%AE%B6%E5%BA%AD%E3%81%A7%E3%81%AE%E3%81%94%E4%BD%BF%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F_2611.pdf", checked: "2026年12月12日" },
         ]}
       />
     </>

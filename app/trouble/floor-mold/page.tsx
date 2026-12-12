@@ -60,7 +60,7 @@ export default function FloorMoldPage() {
             </p>
           </>
         }
-        notice={`このページは東京都「健康・快適居住環境の指針」の「室内のカビ対策」、永大産業（EIDAI）「木質フローリング快適生活マニュアル」、ノダ「木質床材使用上のご注意」、サンゲツのフロアタイルの使用上の注意、東リの床材FAQ（いずれも${CHECKED}確認）をもとにしています。床材の種類によって使える洗剤は異なります。`}
+        notice={`このページは東京都「健康・快適居住環境の指針」の「室内のカビ対策」、永大産業（EIDAI）「木質フローリング快適生活マニュアル」、ノダ「木質床材使用上のご注意」、サンゲツのフロアタイルの使用上の注意、東リの床材FAQ（サンゲツは2026年11月版を2026年12月12日、ほかは${CHECKED}確認）をもとにしています。床材の種類によって使える洗剤は異なります。`}
         sections={[
           {
             heading: "床のカビを取るときに使うもの・避けるもの",
@@ -79,7 +79,7 @@ export default function FloorMoldPage() {
                 ],
                 [
                   "フロアタイルの洗剤",
-                  "化学薬品や強い作用をもつ洗剤、漂白剤などにより、変退色や変質を招く場合がある（サンゲツ）",
+                  "化学薬品や強い作用をもつ洗剤、漂白剤などにより、変退色や変質を招く場合があるため使用は避ける。どうしても使う場合は目立たない場所で試してから（サンゲツ）",
                 ],
                 [
                   "掃除機",
@@ -156,7 +156,7 @@ export default function FloorMoldPage() {
           { label: "東京都「健康・快適居住環境の指針」指針No.9「室内のカビ対策」（PDF）", href: "https://www.hokeniryo1.metro.tokyo.lg.jp/allergy/pdf/indoor03.pdf", checked: CHECKED },
           { label: "永大産業（EIDAI）「木質フローリング快適生活マニュアル」（PDF）", href: "https://www.eidai.com/contact/oteire/pdf/K1892609.pdf", checked: CHECKED },
           { label: "ノダ「木質床材使用上のご注意」（PDF）", href: "https://www.noda-co.jp/pdf/support/notice/shiyoujyou_tyui.pdf", checked: CHECKED },
-          { label: "サンゲツ「ご家庭でのフロアタイルの『お手入れ方法』と『使用上のご注意』」（PDF）", href: "https://contents.sangetsu.co.jp/doc/technical-data/%E3%83%95%E3%83%AD%E3%82%A2%E3%82%BF%E3%82%A4%E3%83%AB_%E3%81%94%E5%AE%B6%E5%BA%AD%E3%81%A7%E3%81%AE%E3%81%94%E4%BD%BF%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F.pdf", checked: CHECKED },
+          { label: "サンゲツ「ご家庭でのフロアタイルの『お手入れ方法』と『使用上のご注意』」（PDF・2026年11月版）", href: "https://contents.sangetsu.co.jp/doc/technical-data/%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9_%E3%83%95%E3%83%AD%E3%82%A2%E3%82%BF%E3%82%A4%E3%83%AB_%E3%81%94%E5%AE%B6%E5%BA%AD%E3%81%A7%E3%81%AE%E3%81%94%E4%BD%BF%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F_2611.pdf", checked: "2026年12月12日" },
           { label: "東リ 床材FAQ「クッションフロアのお手入れ方法について」", href: "https://www.toli.co.jp/faq/floor/11.html", checked: CHECKED },
           { label: "東リ 床材FAQ「バスナの清掃方法を教えてください」", href: "https://www.toli.co.jp/faq/floor/35.html", checked: CHECKED },
         ]}
