@@ -171,6 +171,7 @@ export default function CarpetStainPage() {
         primary={{ href: "/service/carpet-cleaning/", label: "カーペットクリーニングの料金を見る" }}
         secondary={{ href: "/know/floor-symptoms/", label: "床の症状の切り分け方を見る" }}
         related={[
+          { href: "/know/tile-carpet-care/", label: "タイルカーペットの洗い方" },
           { href: "/service/carpet-cleaning/", label: "カーペットクリーニングの料金" },
           { href: "/floor/carpet/", label: "カーペットのガイド" },
           { href: "/know/floor-symptoms/", label: "床の症状の切り分け方" },

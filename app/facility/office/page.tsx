@@ -111,6 +111,7 @@ export default function OfficePage() {
         primary={{ href: "/know/store-office-floor/", label: "店舗・事務所の床清掃" }}
         secondary={{ href: "/service/carpet-cleaning/", label: "カーペットクリーニングの料金" }}
         related={[
+          { href: "/know/tile-carpet-care/", label: "タイルカーペットの洗い方" },
           { href: "/floor/carpet/", label: "カーペットのガイド" },
           { href: "/floor/chemical-floor/", label: "Pタイル・長尺シート" },
           { href: "/service/regular-maintenance/", label: "定期メンテナンス" },

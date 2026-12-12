@@ -110,6 +110,7 @@ export default function PetFloorCarePage() {
         primary={{ href: "/know/daily-care/", label: "日常の手入れを見る" }}
         secondary={{ href: "/service/floor-coating/", label: "フロアコーティングの内容を見る" }}
         related={[
+          { href: "/know/dog-floor-slip/", label: "犬の床の滑り止め" },
           { href: "/know/floor-scratch-prevention/", label: "床の傷・へこみを防ぐ" },
           { href: "/trouble/floor-stain-removal/", label: "床のシミ・汚れの落とし方" },
           { href: "/trouble/wax-slippery/", label: "ワックスを塗って滑る" },

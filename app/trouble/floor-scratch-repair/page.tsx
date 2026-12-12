@@ -106,6 +106,7 @@ export default function FloorScratchRepairPage() {
         primary={{ href: "/service/scratch-repair/", label: "傷補修の内容を見る" }}
         secondary={{ href: "/know/floor-sanding/", label: "床の研磨（サンディング）を見る" }}
         related={[
+          { href: "/know/flooring-replacement/", label: "フローリング張り替えの費用" },
           { href: "/know/floor-scratch-prevention/", label: "床の傷・へこみを防ぐ" },
           { href: "/know/pet-floor-care/", label: "ペットと暮らす床の手入れ" },
           { href: "/trouble/floor-stain-removal/", label: "床のシミ・汚れの落とし方" },

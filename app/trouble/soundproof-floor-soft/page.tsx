@@ -117,6 +117,7 @@ export default function SoundproofFloorSoftPage() {
         primary={{ href: "/know/floor-symptoms/", label: "床の症状の切り分け方を見る" }}
         secondary={{ href: "/trouble/floor-squeak/", label: "床鳴りの原因と対処を見る" }}
         related={[
+          { href: "/know/flooring-overlay/", label: "フローリングの重ね張り" },
           { href: "/know/floor-symptoms/", label: "床の症状の切り分け方" },
           { href: "/trouble/floor-squeak/", label: "フローリングの床鳴り" },
           { href: "/trouble/floor-scratch-repair/", label: "フローリングの傷・へこみの補修" },

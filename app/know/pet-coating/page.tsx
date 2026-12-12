@@ -94,6 +94,7 @@ export default function PetCoatingPage() {
         primary={{ href: "/service/floor-coating/", label: "フロアコーティングの業者を見る" }}
         secondary={{ href: "/know/pet-floor-care/", label: "ペットと暮らす床の手入れを見る" }}
         related={[
+          { href: "/know/dog-floor-slip/", label: "犬の床の滑り止め" },
           { href: "/know/pet-floor-care/", label: "ペットと暮らす床の手入れ" },
           { href: "/know/coating-warranty/", label: "コーティングの保証" },
           { href: "/know/coating-types/", label: "フロアコーティングの種類" },

@@ -141,6 +141,7 @@ export default function FloorSurfacePeelingPage() {
         primary={{ href: "/know/floor-symptoms/", label: "床の症状の切り分け方を見る" }}
         secondary={{ href: "/trouble/floor-scratch-repair/", label: "傷・へこみの補修を見る" }}
         related={[
+          { href: "/know/flooring-replacement/", label: "フローリング張り替えの費用" },
           { href: "/know/floor-symptoms/", label: "床の症状の切り分け方" },
           { href: "/trouble/wax-peeling/", label: "床のワックスがはがれる" },
           { href: "/trouble/floor-scratch-repair/", label: "フローリングの傷・へこみの補修" },

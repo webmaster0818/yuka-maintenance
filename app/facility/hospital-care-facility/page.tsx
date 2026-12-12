@@ -122,6 +122,7 @@ export default function HospitalCareFacilityPage() {
         primary={{ href: "/service/regular-maintenance/", label: "定期メンテナンスの内容を見る" }}
         secondary={{ href: "/know/store-office-floor/", label: "店舗・事務所の床清掃" }}
         related={[
+          { href: "/floor/linoleum/", label: "リノリウムの床の手入れ" },
           { href: "/floor/chemical-floor/", label: "Pタイル・長尺シート" },
           { href: "/service/stripping-wash/", label: "剥離洗浄" },
           { href: "/service/glass-coating/", label: "ガラスフロアコーティング" },
