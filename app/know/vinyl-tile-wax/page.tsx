@@ -124,6 +124,7 @@ export default function VinylTileWaxPage() {
       primary={{ href: "/floor/tile/", label: "タイルのガイドを見る" }}
       secondary={{ href: "/service/wax/", label: "ワックスがけの内容を見る" }}
       related={[
+        { href: "/know/floor-tile-overlay/", label: "フロアタイルの重ね貼り" },
         { href: "/know/toilet-sanitary-floor/", label: "トイレ・洗面所の床" },
         { href: "/know/store-office-floor/", label: "店舗・事務所の床清掃" },
         { href: "/know/stripping-decision/", label: "剥離洗浄の判断" },

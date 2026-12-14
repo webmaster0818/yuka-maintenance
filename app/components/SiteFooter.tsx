@@ -156,6 +156,7 @@ export default function SiteFooter() {
             <Link href="/facility/school-nursery/" className="hover:text-[#F59E0B] transition-colors">学校・保育園の床清掃</Link>
             <Link href="/facility/restaurant/" className="hover:text-[#F59E0B] transition-colors">飲食店の床清掃</Link>
             <Link href="/facility/office/" className="hover:text-[#F59E0B] transition-colors">オフィスの床清掃</Link>
+            <Link href="/facility/gym/" className="hover:text-[#F59E0B] transition-colors">体育館の床のメンテナンス</Link>
             <Link href="/maker/woodone/" className="hover:text-[#F59E0B] transition-colors">ウッドワンの床材のお手入れ</Link>
             <Link href="/product/rinrei-non-bright/" className="hover:text-[#F59E0B] transition-colors">リンレイ ノンブライト</Link>
             <Link href="/trouble/wax-whitening/" className="hover:text-[#F59E0B] transition-colors">ワックスが白くなる</Link>

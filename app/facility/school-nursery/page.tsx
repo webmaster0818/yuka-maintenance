@@ -140,6 +140,7 @@ export default function SchoolNurseryPage() {
         primary={{ href: "/service/wax/", label: "ワックスがけの費用・業者選び" }}
         secondary={{ href: "/know/floor-sanding/", label: "フローリングの研磨" }}
         related={[
+          { href: "/facility/gym/", label: "体育館の床のメンテナンス" },
           { href: "/floor/linoleum/", label: "リノリウムの床の手入れ" },
           { href: "/maker/osmo/", label: "オスモカラー塗装の床" },
           { href: "/product/rinrei-hightech-flooring-coat/", label: "ハイテクフローリングコート" },

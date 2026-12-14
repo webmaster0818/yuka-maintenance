@@ -100,6 +100,7 @@ export default function MukuFloorCarePage() {
       primary={{ href: "/know/floor-sanding/", label: "フローリングの研磨について見る" }}
       secondary={{ href: "/floor/flooring/", label: "フローリングのガイドを見る" }}
       related={[
+        { href: "/floor/tsukiita/", label: "突板フローリングの手入れ" },
         { href: "/know/no-wax-floor/", label: "ワックス不可の床材" },
         { href: "/know/skip-wax/", label: "ワックスをかけない場合" },
         { href: "/know/wax-types/", label: "ワックスの種類と選び方" },

@@ -111,6 +111,7 @@ export default function ChemicalFloorPage() {
         primary={{ href: "/service/stripping-wash/", label: "剥離洗浄の内容を見る" }}
         secondary={{ href: "/service/regular-maintenance/", label: "定期メンテナンスを見る" }}
         related={[
+          { href: "/know/floor-tile-overlay/", label: "フロアタイルの重ね貼り" },
           { href: "/floor/linoleum/", label: "リノリウムの床の手入れ" },
           { href: "/maker/tajima/", label: "タジマの床材のお手入れ" },
           { href: "/maker/sangetsu/", label: "サンゲツの床材のお手入れ" },

@@ -110,6 +110,7 @@ export default function FloorSandingPage() {
       primary={{ href: "/company/cleanexpress/", label: "クリーンエクスプレスの会社概要を見る" }}
       secondary={{ href: "/service/scratch-repair/", label: "傷補修の内容を見る" }}
       related={[
+        { href: "/floor/tsukiita/", label: "突板フローリングの手入れ" },
         { href: "/know/flooring-replacement/", label: "フローリング張り替えの費用" },
         { href: "/know/flooring-overlay/", label: "フローリングの重ね張り" },
         { href: "/know/muku-floor-care/", label: "無垢フローリングの手入れ" },
