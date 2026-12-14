@@ -140,6 +140,8 @@ export default function FlooringReplacementPage() {
         primary={{ href: "/know/flooring-overlay/", label: "フローリングの重ね張りを見る" }}
         secondary={{ href: "/know/floor-sanding/", label: "床の研磨（サンディング）を見る" }}
         related={[
+          { href: "/know/tatami-to-flooring-diy/", label: "畳をフローリングにDIYで替える前に" },
+          { href: "/know/floor-protection/", label: "床の養生のしかた" },
           { href: "/trouble/floor-scratch-repair/", label: "フローリングの傷補修" },
           { href: "/trouble/floor-squeak/", label: "床がきしむ・鳴るとき" },
           { href: "/trouble/floor-surface-peeling/", label: "フローリングの表面の剥がれ" },

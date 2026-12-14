@@ -132,6 +132,7 @@ export default function DogFloorSlipPage() {
         primary={{ href: "/know/pet-floor-care/", label: "ペットと暮らす床の手入れを見る" }}
         secondary={{ href: "/know/pet-coating/", label: "ペット向けコーティングを見る" }}
         related={[
+          { href: "/know/slip-resistance/", label: "滑り抵抗係数（C.S.R）とは" },
           { href: "/trouble/wax-slippery/", label: "ワックスを塗って滑る" },
           { href: "/know/flooring-overlay/", label: "フローリングの重ね張り" },
           { href: "/know/tile-carpet-care/", label: "タイルカーペットの洗い方" },

@@ -110,6 +110,7 @@ export default function FloorScratchPreventionPage() {
         primary={{ href: "/service/scratch-repair/", label: "傷補修の内容を見る" }}
         secondary={{ href: "/know/daily-care/", label: "日常の手入れを見る" }}
         related={[
+          { href: "/know/floor-protection/", label: "床の養生のしかた" },
           { href: "/trouble/floor-scratch-repair/", label: "フローリングの傷・へこみの補修" },
           { href: "/know/pet-floor-care/", label: "ペットと暮らす床の手入れ" },
           { href: "/know/robot-cleaner-floor/", label: "ロボット掃除機と床" },

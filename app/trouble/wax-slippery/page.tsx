@@ -104,6 +104,7 @@ export default function WaxSlipperyPage() {
         primary={{ href: "/service/wax/", label: "ワックスがけの内容を見る" }}
         secondary={{ href: "/service/stripping-wash/", label: "剥離洗浄の内容を見る" }}
         related={[
+          { href: "/know/slip-resistance/", label: "滑り抵抗係数（C.S.R）とは" },
           { href: "/know/dog-floor-slip/", label: "犬の床の滑り止め" },
           { href: "/trouble/wax-whitening/", label: "ワックスが白くなる" },
           { href: "/trouble/wax-sticky/", label: "ワックスがベタつく" },
