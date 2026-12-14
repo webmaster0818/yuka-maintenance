@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import reviewsData from "@/data/reviews.json";
 import Breadcrumb from "@/app/components/Breadcrumb";
 import { DEFAULT_OG_IMAGE } from "../../lib/og";
+import { affiliateLinks } from "@/data/affiliate";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -230,7 +231,16 @@ export default async function ReviewPage({ params }: Props) {
       </section>
 
       {/* CTA */}
-      {r.officialUrl ? (
+      {affiliateLinks[r.slug] ? (
+        <div className="rounded-2xl border border-border bg-surface-alt p-6 text-center">
+          <p className="text-sm text-text-secondary mb-4">公式サイトで対応エリアや見積もりの流れを確認できます。<span className="ml-1 text-xs text-text-muted">［PR］</span></p>
+          <div
+            className="[&_a]:inline-flex [&_a]:items-center [&_a]:justify-center [&_a]:px-6 [&_a]:py-3 [&_a]:rounded-xl [&_a]:bg-primary [&_a]:text-white [&_a]:font-bold hover:[&_a]:opacity-90"
+            dangerouslySetInnerHTML={{ __html: affiliateLinks[r.slug] }}
+          />
+          <p className="mt-3 text-xs text-text-muted">本ページにはPR（広告）を含みます。掲載情報は{r.updatedAt}時点のものです。</p>
+        </div>
+      ) : r.officialUrl ? (
         <div className="rounded-2xl border border-border bg-surface-alt p-6 text-center">
           <p className="text-sm text-text-secondary mb-4">公式サイトで対応エリアや見積もりの流れを確認できます。</p>
           <a href={r.officialUrl} target="_blank" rel="noopener noreferrer"

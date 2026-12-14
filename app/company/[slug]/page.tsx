@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import Breadcrumb from "@/app/components/Breadcrumb";
 import companies from "@/data/companies.json";
+import { affiliateLinks } from "@/data/affiliate";
 import SourcedRating from "@/app/components/SourcedRating";
 import { hasReviewArticle } from "@/app/lib/verifiedRating";
 import Link from "next/link";
@@ -244,6 +245,12 @@ export default async function CompanyPage({
           <p className="text-sm text-[#78350F] mb-4">
             料金の見積もりは無料です。公式サイトからお問い合わせいただけます。
           </p>
+          {affiliateLinks[company.slug] ? (
+            <div
+              className="[&_a]:inline-block [&_a]:bg-[#92400E] [&_a]:text-white [&_a]:font-bold [&_a]:py-3 [&_a]:px-8 [&_a]:rounded-full hover:[&_a]:bg-[#78350F]"
+              dangerouslySetInnerHTML={{ __html: affiliateLinks[company.slug] }}
+            />
+          ) : (
           <a
             href={company.url}
             target="_blank"
@@ -252,7 +259,8 @@ export default async function CompanyPage({
           >
             公式サイトで無料見積もり
           </a>
-          <p className="text-xs text-[#92400E] mt-3 font-medium">※当サイトはPR・広告を含みます</p>
+          )}
+          <p className="text-xs text-[#92400E] mt-3 font-medium">{affiliateLinks[company.slug] ? "［PR］このリンクは広告（アフィリエイト）です。" : ""}※当サイトはPR・広告を含みます</p>
         </div>
 
         {/* Other Companies */}
