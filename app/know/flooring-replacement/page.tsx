@@ -141,6 +141,9 @@ export default function FlooringReplacementPage() {
         secondary={{ href: "/know/floor-sanding/", label: "床の研磨（サンディング）を見る" }}
         related={[
           { href: "/know/tatami-to-flooring-diy/", label: "畳をフローリングにDIYで替える前に" },
+          { href: "/know/floor-reform-subsidy/", label: "床リフォームの補助金" },
+          { href: "/know/floor-material-types/", label: "床材の種類と特徴" },
+          { href: "/know/kitchen-flooring/", label: "キッチンの床リフォームと床材" },
           { href: "/know/floor-protection/", label: "床の養生のしかた" },
           { href: "/trouble/floor-scratch-repair/", label: "フローリングの傷補修" },
           { href: "/trouble/floor-squeak/", label: "床がきしむ・鳴るとき" },

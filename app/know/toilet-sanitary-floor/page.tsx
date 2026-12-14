@@ -92,6 +92,8 @@ export default function ToiletSanitaryFloorPage() {
       secondary={{ href: "/know/no-wax-floor/", label: "ワックスができない床材を見る" }}
       related={[
         { href: "/know/skip-wax/", label: "ワックスをかけない場合" },
+        { href: "/know/toilet-flooring/", label: "トイレの床材の選び方" },
+        { href: "/know/washroom-flooring/", label: "洗面所の床材の選び方" },
         { href: "/know/vinyl-tile-wax/", label: "タイルの床とワックス" },
         { href: "/know/daily-care/", label: "施工後の日常の手入れ" },
         { href: "/know/floor-cleaning-menu/", label: "床クリーニングの作業内容" },

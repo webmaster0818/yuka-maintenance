@@ -134,6 +134,7 @@ export default function TsukiitaPage() {
         secondary={{ href: "/know/flooring-cleaning/", label: "フローリングの掃除方法を見る" }}
         related={[
           { href: "/know/muku-floor-care/", label: "無垢フローリングの手入れ" },
+          { href: "/know/floor-material-types/", label: "床材の種類と特徴" },
           { href: "/know/floor-sanding/", label: "フローリングの研磨" },
           { href: "/know/no-wax-floor/", label: "ワックスができない床材" },
           { href: "/maker/woodtec/", label: "朝日ウッドテックの床材のお手入れ" },
