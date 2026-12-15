@@ -50,7 +50,7 @@ export default async function ReviewPage({ params }: Props) {
         headline: r.title,
         description: r.metaDescription,
         image: `https://yuka-maintenance.com${r.heroImage}`,
-        dateModified: "2026-06-16",
+        dateModified: (r as any).dateModified ?? "2026-06-16",
         author: { "@type": "Organization", name: "床メンテナンス110番" },
         publisher: { "@type": "Organization", name: "床メンテナンス110番", url: "https://yuka-maintenance.com/" },
         mainEntityOfPage: `https://yuka-maintenance.com/review/${r.slug}/`,
@@ -76,7 +76,7 @@ export default async function ReviewPage({ params }: Props) {
         <span className="label inline-block mb-3 text-primary">業者レビュー</span>
         <h1 className="text-2xl sm:text-3xl font-bold leading-snug text-text-primary mb-4">{r.title}</h1>
         <div className="flex items-center gap-3 text-sm text-text-muted mb-6">
-          <time dateTime="2026-06-16">最終更新：{r.updatedAt}</time>
+          <time dateTime={r.dateModified ?? "2026-06-16"}>最終更新：{r.updatedAt}</time>
           <span className="w-px h-3 bg-border" />
           <span>床メンテナンス110番編集部</span>
         </div>
@@ -228,6 +228,13 @@ export default async function ReviewPage({ params }: Props) {
       <section id="summary" className="scroll-mt-20 mb-10">
         <h2 className="text-xl font-bold text-text-primary border-l-4 border-primary pl-3 mb-5">まとめ</h2>
         <p className="text-[15px] leading-8 text-text-secondary">{r.summary}</p>
+        {r.relatedLinks && (
+          <ul className="mt-5 space-y-2 text-sm">
+            {r.relatedLinks.map((l: any) => (
+              <li key={l.href}><Link href={l.href} className="text-primary underline underline-offset-2">{l.label}</Link></li>
+            ))}
+          </ul>
+        )}
       </section>
 
       {/* CTA */}

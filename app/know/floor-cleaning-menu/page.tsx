@@ -100,6 +100,7 @@ export default function FloorCleaningMenuPage() {
       primary={{ href: "/service/wax/", label: "ワックスがけの内容を見る" }}
       secondary={{ href: "/know/wax-price-official/", label: "公式料金表の比べ方を見る" }}
       related={[
+        { href: "/review/osoujihonpo/", label: "おそうじ本舗の口コミ・評判" },
         { href: "/company/duskin/", label: "ダスキン" },
         { href: "/company/kuma-house/", label: "くまハウス" },
         { href: "/company/pvs-cleaning/", label: "PVSクリーニング" },
