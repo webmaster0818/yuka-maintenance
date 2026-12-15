@@ -105,6 +105,7 @@ export default function KitchenFlooringPage() {
         primary={{ href: "/know/flooring-replacement/", label: "張り替えの費用を見る" }}
         secondary={{ href: "/know/washroom-flooring/", label: "洗面所の床材の選び方を見る" }}
         related={[
+          { href: "/know/entrance-flooring/", label: "玄関の床リフォームと床材" },
           { href: "/know/washroom-flooring/", label: "洗面所の床材の選び方" },
           { href: "/know/floor-material-types/", label: "床材の種類と特徴" },
           { href: "/know/toilet-flooring/", label: "トイレの床材の選び方" },

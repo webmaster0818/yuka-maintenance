@@ -91,6 +91,7 @@ export default function FloorMaterialTypesPage() {
             table: {
               head: ["床材", "当サイトのページ"],
               rows: [
+                ["フローリング全般", <Link key="f" href="/know/flooring-types/" className="underline">フローリングの種類（無垢・挽き板・突板・シート）</Link>],
                 ["無垢フローリング", <Link key="m" href="/know/muku-floor-care/" className="underline">無垢フローリングの手入れとワックス</Link>],
                 ["突板フローリング", <Link key="t" href="/floor/tsukiita/" className="underline">突板フローリングとは</Link>],
                 ["シートフローリング", <Link key="s" href="/know/sheet-flooring-coating/" className="underline">シートフローリングとフロアコーティング</Link>],
@@ -99,6 +100,7 @@ export default function FloorMaterialTypesPage() {
                 ["Pタイル・長尺シート", <Link key="p" href="/floor/chemical-floor/" className="underline">Pタイル・長尺シート（化学床）のワックスと剥離洗浄</Link>],
                 ["タイル", <Link key="ti" href="/floor/tile/" className="underline">タイルのメンテナンス</Link>],
                 ["タイルカーペット", <Link key="tc" href="/know/tile-carpet-care/" className="underline">タイルカーペットの洗い方と掃除の頻度</Link>],
+                ["コルクタイル", <Link key="co" href="/floor/cork/" className="underline">コルクタイルの床とは</Link>],
                 ["リノリウム", <Link key="l" href="/floor/linoleum/" className="underline">リノリウムの床</Link>],
                 ["畳（和紙畳・樹脂畳）", <Link key="ta" href="/know/tatami-care/" className="underline">和紙畳・樹脂畳のお手入れ</Link>],
               ],
@@ -116,6 +118,7 @@ export default function FloorMaterialTypesPage() {
           { href: "/know/washroom-flooring/", label: "洗面所の床材の選び方" },
           { href: "/know/toilet-flooring/", label: "トイレの床材の選び方" },
           { href: "/know/flooring-replacement/", label: "フローリング張り替えの費用" },
+          { href: "/know/entrance-flooring/", label: "玄関の床リフォームと床材" },
           { href: "/know/no-wax-floor/", label: "ワックスができない床材" },
           { href: "/know/floor-reform-subsidy/", label: "床リフォームの補助金" },
         ]}

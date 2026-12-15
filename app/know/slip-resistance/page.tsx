@@ -114,6 +114,7 @@ export default function SlipResistancePage() {
         primary={{ href: "/know/dog-floor-slip/", label: "床の滑り止めを比べる" }}
         secondary={{ href: "/know/wax-types/", label: "ワックスの種類を見る" }}
         related={[
+          { href: "/know/entrance-flooring/", label: "玄関の床リフォームと床材" },
           { href: "/know/dog-floor-slip/", label: "犬がフローリングで滑るときの滑り止め" },
           { href: "/know/coating-merit/", label: "フロアコーティングのメリット" },
           { href: "/facility/restaurant/", label: "飲食店の床" },

@@ -133,6 +133,7 @@ export default function TsukiitaPage() {
         primary={{ href: "/floor/flooring/", label: "フローリングのガイドを見る" }}
         secondary={{ href: "/know/flooring-cleaning/", label: "フローリングの掃除方法を見る" }}
         related={[
+          { href: "/know/flooring-types/", label: "フローリングの種類" },
           { href: "/know/muku-floor-care/", label: "無垢フローリングの手入れ" },
           { href: "/know/floor-material-types/", label: "床材の種類と特徴" },
           { href: "/know/floor-sanding/", label: "フローリングの研磨" },
