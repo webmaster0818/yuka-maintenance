@@ -129,6 +129,7 @@ export default function SoundproofFlooringPage() {
         secondary={{ href: "/trouble/soundproof-floor-soft/", label: "沈む感じの原因を見る" }}
         related={[
           { href: "/trouble/soundproof-floor-soft/", label: "防音フローリングが沈む感じ" },
+          { href: "/know/double-floor/", label: "二重床と直床の違い" },
           { href: "/know/flooring-types/", label: "フローリングの種類" },
           { href: "/know/flooring-overlay/", label: "フローリングの重ね張り" },
           { href: "/know/flooring-replacement/", label: "フローリング張り替えの費用" },

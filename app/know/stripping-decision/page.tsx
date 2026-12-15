@@ -261,6 +261,8 @@ export default function StrippingDecisionPage() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
             {[
               { href: "/know/recoat-timing/", label: "塗り替えのサイン" },
+              { href: "/know/wax-remover/", label: "剥離剤の種類と使い方" },
+              { href: "/know/floor-polisher/", label: "床用ポリッシャー" },
               { href: "/know/wax-types/", label: "ワックスの種類" },
               { href: "/know/coating-types/", label: "コーティングの種類" },
               { href: "/service/scratch-repair/", label: "傷補修" },

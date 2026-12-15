@@ -97,6 +97,8 @@ export default function FloorMaterialTypesPage() {
                 ["シートフローリング", <Link key="s" href="/know/sheet-flooring-coating/" className="underline">シートフローリングとフロアコーティング</Link>],
                 ["クッションフロア", <Link key="c" href="/floor/cushion-floor/" className="underline">クッションフロアのメンテナンス</Link>],
                 ["フロアタイル", <Link key="v" href="/know/vinyl-tile-wax/" className="underline">フロアタイルにワックスは必要？</Link>],
+                ["Pタイル", <Link key="pt" href="/floor/p-tile/" className="underline">Pタイルとは（フロアタイルとの違いと石綿の確認）</Link>],
+                ["長尺シート", <Link key="ls" href="/floor/long-vinyl-sheet/" className="underline">長尺シートとは（種類と厚み）</Link>],
                 ["Pタイル・長尺シート", <Link key="p" href="/floor/chemical-floor/" className="underline">Pタイル・長尺シート（化学床）のワックスと剥離洗浄</Link>],
                 ["タイル", <Link key="ti" href="/floor/tile/" className="underline">タイルのメンテナンス</Link>],
                 ["タイルカーペット", <Link key="tc" href="/know/tile-carpet-care/" className="underline">タイルカーペットの洗い方と掃除の頻度</Link>],

@@ -111,6 +111,10 @@ export default function ChemicalFloorPage() {
         primary={{ href: "/service/stripping-wash/", label: "剥離洗浄の内容を見る" }}
         secondary={{ href: "/service/regular-maintenance/", label: "定期メンテナンスを見る" }}
         related={[
+          { href: "/floor/long-vinyl-sheet/", label: "長尺シートとは" },
+          { href: "/floor/p-tile/", label: "Pタイルとは・石綿の確認" },
+          { href: "/know/wax-remover/", label: "ワックス剥離剤の種類と使い方" },
+          { href: "/know/floor-polisher/", label: "床用ポリッシャーの使い方" },
           { href: "/know/floor-tile-overlay/", label: "フロアタイルの重ね貼り" },
           { href: "/floor/linoleum/", label: "リノリウムの床の手入れ" },
           { href: "/maker/tajima/", label: "タジマの床材のお手入れ" },

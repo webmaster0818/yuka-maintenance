@@ -101,6 +101,7 @@ export default function StoreOfficeFloorPage() {
       related={[
         { href: "/know/floor-cleaning-menu/", label: "床クリーニングの作業内容" },
         { href: "/know/wax-price-official/", label: "ワックスがけ料金の比較" },
+        { href: "/know/floor-polisher/", label: "床用ポリッシャーの使い方" },
         { href: "/know/stripping-decision/", label: "剥離洗浄の判断" },
         { href: "/company/kuma-house/", label: "くまハウス" },
       ]}

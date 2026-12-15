@@ -124,6 +124,7 @@ export default function LinoleumPage() {
         secondary={{ href: "/service/regular-maintenance/", label: "定期メンテナンスを見る" }}
         related={[
           { href: "/floor/chemical-floor/", label: "Pタイル・長尺シート" },
+          { href: "/floor/long-vinyl-sheet/", label: "長尺シートとは" },
           { href: "/facility/hospital-care-facility/", label: "病院・高齢者施設の床清掃" },
           { href: "/facility/school-nursery/", label: "学校・保育園の床清掃" },
           { href: "/maker/tajima/", label: "タジマの床材のお手入れ" },

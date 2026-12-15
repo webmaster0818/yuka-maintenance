@@ -124,6 +124,7 @@ export default function WaxHagashiJouzuPage() {
         secondary={{ href: "/know/stripping-decision/", label: "剥離洗浄の判断" }}
         related={[
           { href: "/trouble/wax-spot-repair/", label: "足跡・髪の毛・シミの部分補修" },
+          { href: "/know/wax-remover/", label: "ワックス剥離剤7製品の比較" },
           { href: "/product/rinrei-all/", label: "リンレイ オール" },
           { href: "/product/rinrei-hightech-flooring-coat/", label: "ハイテクフローリングコート" },
           { href: "/maker/panasonic/", label: "パナソニックの床" },
