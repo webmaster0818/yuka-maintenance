@@ -48,7 +48,7 @@ export default function FloorScratchPreventionPage() {
             </p>
           </>
         }
-        notice={`このページはパナソニック・朝日ウッドテック・EIDAI・ウッドワン・ノダ・サンゲツの公式のお手入れの案内（いずれも${CHECKED}確認）をもとにしています。`}
+        notice={`このページはパナソニック・朝日ウッドテック・EIDAI・ウッドワン・ノダ・サンゲツの公式のお手入れの案内（サンゲツは2026年11月版を2026年12月15日、ほかは${CHECKED}確認）をもとにしています。`}
         sections={[
           {
             heading: "キャスター付きの椅子・家具の扱い（メーカー別）",
@@ -93,7 +93,7 @@ export default function FloorScratchPreventionPage() {
           {
             heading: "クッションフロア・フロアタイルの場合",
             paras: [
-              "サンゲツは家庭用フロアタイルについて、重量物やキャスター、車輪のしごきで表面を傷つけたり膨れを発生させたりする可能性があり、家具やハイヒールなどの局部荷重で凹み跡が残る場合があるとしています。",
+              "サンゲツは家庭用フロアタイルについて、家具などの重量物やキャスターなどの移動で表面の傷や膨れが生じることがあり、ピアノや家具の足部分などの局部荷重で凹み跡が残る場合があるとして、当て板などで荷重を分散させるよう案内しています。",
               "東リは、ワゴンや家具のキャスターなどのゴム製品がクッションフロアに接すると、成分が移行して変色（ゴム汚染）することがあり、後から取り除くことはできないとしています。床材との間に紙や布を一枚挟むよう案内しています。",
             ],
             note: (
@@ -124,7 +124,7 @@ export default function FloorScratchPreventionPage() {
           { label: "永大産業（EIDAI）「木質フローリング快適生活マニュアル」（PDF）", href: "https://www.eidai.com/contact/oteire/pdf/K1892609.pdf", checked: CHECKED },
           { label: "ウッドワン「木質床材お手入れマニュアル」（床材全般・PDF）", href: "https://www.woodone.co.jp/static/digitalcatalog/pdf/461_F-AL.pdf", checked: CHECKED },
           { label: "株式会社ノダ「床材についてのよくあるご質問」", href: "https://www.noda-co.jp/support/faq/floor/", checked: CHECKED },
-          { label: "サンゲツ「ご家庭でのフロアタイルの『お手入れ方法』と『使用上のご注意』」（PDF）", href: "https://contents.sangetsu.co.jp/doc/technical-data/%E3%83%95%E3%83%AD%E3%82%A2%E3%82%BF%E3%82%A4%E3%83%AB_%E3%81%94%E5%AE%B6%E5%BA%AD%E3%81%A7%E3%81%AE%E3%81%94%E4%BD%BF%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F.pdf", checked: CHECKED },
+          { label: "サンゲツ「ご家庭でのフロアタイルの『お手入れ方法』と『使用上のご注意』」（PDF・2026年11月版）", href: "https://contents.sangetsu.co.jp/doc/technical-data/%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9_%E3%83%95%E3%83%AD%E3%82%A2%E3%82%BF%E3%82%A4%E3%83%AB_%E3%81%94%E5%AE%B6%E5%BA%AD%E3%81%A7%E3%81%AE%E3%81%94%E4%BD%BF%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F_2611.pdf", checked: "2026年12月15日" },
           { label: "東リ 床材FAQ「クッションフロアが変色したときの対応策は？」", href: "https://www.toli.co.jp/faq/floor/13.html", checked: CHECKED },
         ]}
       />

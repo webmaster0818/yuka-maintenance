@@ -48,7 +48,7 @@ export default function HeaterHotCarpetFloorPage() {
             </p>
           </>
         }
-        notice={`このページはパナソニック・EIDAI・ウッドワン・朝日ウッドテック・サンゲツの公式のお手入れの案内（いずれも${CHECKED}確認）をもとにしています。`}
+        notice={`このページはパナソニック・EIDAI・ウッドワン・朝日ウッドテック・サンゲツの公式のお手入れの案内（サンゲツは2026年11月版を2026年12月15日、ほかは${CHECKED}確認）をもとにしています。`}
         sections={[
           {
             heading: "熱源ごとの注意（メーカーの案内）",
@@ -97,7 +97,7 @@ export default function HeaterHotCarpetFloorPage() {
           {
             heading: "フロアタイル・ビニル床の場合",
             paras: [
-              "サンゲツは家庭用フロアタイルについて、熱によって変退色・溶融する可能性があるとしています。温風ヒーターの吹き出し口には断熱できるマットを置き、温風が直接当たらないようにするよう案内しています。ホットカーペットなど暖房器具の熱が長時間加わると、変質や変色、突き上げや膨れの原因になるとしています。",
+              "サンゲツは家庭用フロアタイルについて、熱によって変退色・溶融する可能性があるとしています。温風ヒーターの吹き出し口には断熱できるマットを置き、温風が直接当たらないようにするよう案内しています。ホットカーペットなど暖房器具の熱が長時間にわたり直接加わると、変質や変色、突き上げや膨れ、目隙の原因になるとし、使う場合は床に熱が伝わらないよう遮熱マットを敷くなどの対策をするよう案内しています。",
             ],
           },
           {
@@ -122,7 +122,7 @@ export default function HeaterHotCarpetFloorPage() {
           { label: "永大産業（EIDAI）「木質フローリング快適生活マニュアル」（PDF）", href: "https://www.eidai.com/contact/oteire/pdf/K1892609.pdf", checked: CHECKED },
           { label: "ウッドワン「木質床材お手入れマニュアル」（床材全般・PDF）", href: "https://www.woodone.co.jp/static/digitalcatalog/pdf/461_F-AL.pdf", checked: CHECKED },
           { label: "朝日ウッドテック「生活される上でのご注意」", href: "https://www.woodtec.co.jp/maintenance/index05/", checked: CHECKED },
-          { label: "サンゲツ「ご家庭でのフロアタイルの『お手入れ方法』と『使用上のご注意』」（PDF）", href: "https://contents.sangetsu.co.jp/doc/technical-data/%E3%83%95%E3%83%AD%E3%82%A2%E3%82%BF%E3%82%A4%E3%83%AB_%E3%81%94%E5%AE%B6%E5%BA%AD%E3%81%A7%E3%81%AE%E3%81%94%E4%BD%BF%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F.pdf", checked: CHECKED },
+          { label: "サンゲツ「ご家庭でのフロアタイルの『お手入れ方法』と『使用上のご注意』」（PDF・2026年11月版）", href: "https://contents.sangetsu.co.jp/doc/technical-data/%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9_%E3%83%95%E3%83%AD%E3%82%A2%E3%82%BF%E3%82%A4%E3%83%AB_%E3%81%94%E5%AE%B6%E5%BA%AD%E3%81%A7%E3%81%AE%E3%81%94%E4%BD%BF%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F_2611.pdf", checked: "2026年12月15日" },
         ]}
       />
     </>
