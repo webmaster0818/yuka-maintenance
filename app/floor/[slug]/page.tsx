@@ -18,6 +18,12 @@ const relatedKnow: Record<string, { href: string; label: string }[]> = {
     { href: "/know/vinyl-tile-wax/", label: "タイルの床とワックス" },
     { href: "/know/store-office-floor/", label: "店舗・事務所の床清掃" },
     { href: "/service/stone-tile-coating/", label: "玄関タイル・石材のコーティング" },
+    { href: "/floor/terracotta/", label: "テラコッタの床" },
+  ],
+  marble: [
+    { href: "/trouble/marble-stain/", label: "大理石の床のシミ" },
+    { href: "/service/stone-tile-coating/", label: "玄関タイル・石材のコーティング" },
+    { href: "/product/rinrei-ishiyuka-wax/", label: "石床用樹脂ワックス" },
   ],
 };
 

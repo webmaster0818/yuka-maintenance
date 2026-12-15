@@ -121,6 +121,7 @@ export default function StoneTileCoatingPage() {
         primary={{ href: "/service/floor-coating/", label: "フロアコーティングの費用・業者選び" }}
         secondary={{ href: "/service/shiraki-coating/", label: "和室の白木コーティングの比較" }}
         related={[
+          { href: "/trouble/marble-stain/", label: "大理石の床のシミ" },
           { href: "/company/cleanexpress/", label: "クリーンエクスプレス" },
           { href: "/company/belcasa/", label: "ベルカーサ" },
           { href: "/company/fsscoat/", label: "FSSCOAT" },

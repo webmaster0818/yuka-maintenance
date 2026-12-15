@@ -109,6 +109,7 @@ export default function TatamiToFlooringDiyPage() {
         primary={{ href: "/know/flooring-replacement/", label: "張り替えの費用を見る" }}
         secondary={{ href: "/know/tatami-care/", label: "畳のお手入れを見る" }}
         related={[
+          { href: "/know/tatami-cleaning/", label: "畳の掃除方法（い草）" },
           { href: "/know/flooring-replacement/", label: "フローリング張り替えの費用" },
           { href: "/know/flooring-overlay/", label: "フローリングの重ね張り" },
           { href: "/know/floor-tile-overlay/", label: "フロアタイルの重ね貼り・置くだけ施工" },

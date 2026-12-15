@@ -143,6 +143,7 @@ export default function FloorMoldPage() {
         primary={{ href: "/know/floor-symptoms/", label: "床の症状の切り分け方を見る" }}
         secondary={{ href: "/trouble/floor-stain-removal/", label: "床のシミ・汚れの落とし方を見る" }}
         related={[
+          { href: "/know/tatami-cleaning/", label: "畳の掃除方法（い草）" },
           { href: "/know/floor-symptoms/", label: "床の症状の切り分け方" },
           { href: "/trouble/floor-stain-removal/", label: "床のシミ・汚れの落とし方" },
           { href: "/trouble/floor-odor/", label: "新しいフローリングの臭い" },

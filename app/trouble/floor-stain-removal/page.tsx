@@ -104,6 +104,8 @@ export default function FloorStainRemovalPage() {
         primary={{ href: "/know/daily-care/", label: "日常の手入れを見る" }}
         secondary={{ href: "/service/stripping-wash/", label: "剥離洗浄の内容を見る" }}
         related={[
+          { href: "/trouble/tatami-stain/", label: "畳のシミの取り方" },
+          { href: "/trouble/marble-stain/", label: "大理石の床のシミ" },
           { href: "/trouble/wax-spot-repair/", label: "足跡・髪の毛・シミの部分補修" },
           { href: "/know/pet-floor-care/", label: "ペットと暮らす床の手入れ" },
           { href: "/know/floor-water-damage/", label: "水こぼし・結露から床を守る" },

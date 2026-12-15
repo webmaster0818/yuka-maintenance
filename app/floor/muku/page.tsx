@@ -128,6 +128,7 @@ export default function MukuFlooringPage() {
         primary={{ href: "/know/muku-floor-care/", label: "無垢フローリングの手入れを見る" }}
         secondary={{ href: "/know/flooring-types/", label: "フローリングの種類を見る" }}
         related={[
+          { href: "/floor/hikiita/", label: "挽き板フローリングとは" },
           { href: "/know/muku-floor-care/", label: "無垢フローリングの手入れとワックス" },
           { href: "/know/flooring-types/", label: "フローリングの種類" },
           { href: "/floor/tsukiita/", label: "突板フローリングとは" },

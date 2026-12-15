@@ -106,6 +106,8 @@ export default function TatamiCarePage() {
         primary={{ href: "/know/daily-care/", label: "日常の手入れを見る" }}
         secondary={{ href: "/maker/daiken/", label: "DAIKENの床のお手入れを見る" }}
         related={[
+          { href: "/know/tatami-cleaning/", label: "畳の掃除方法（い草）" },
+          { href: "/trouble/tatami-stain/", label: "畳のシミの取り方" },
           { href: "/know/tatami-to-flooring-diy/", label: "畳をフローリングにDIYで替える前に" },
           { href: "/know/robot-cleaner-floor/", label: "ロボット掃除機と床" },
           { href: "/know/steam-mop-floor/", label: "床にスチームモップは使えるか" },

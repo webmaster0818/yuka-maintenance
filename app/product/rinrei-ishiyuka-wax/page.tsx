@@ -114,6 +114,8 @@ export default function IshiyukaWaxPage() {
         primary={{ href: "/floor/marble/", label: "大理石の床のガイド" }}
         secondary={{ href: "/floor/tile/", label: "タイル床のガイド" }}
         related={[
+          { href: "/trouble/marble-stain/", label: "大理石の床のシミ" },
+          { href: "/floor/terracotta/", label: "テラコッタの床とは" },
           { href: "/product/rinrei-all/", label: "リンレイ オール" },
           { href: "/product/rinrei-wax-hagashi-jouzu/", label: "ワックスはがし上手" },
           { href: "/maker/lixil/", label: "LIXILの床のお手入れ" },

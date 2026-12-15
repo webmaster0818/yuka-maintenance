@@ -121,6 +121,7 @@ export default function EntranceFlooringPage() {
         primary={{ href: "/know/floor-reform-subsidy/", label: "床リフォームの補助金を見る" }}
         secondary={{ href: "/know/slip-resistance/", label: "滑りにくさの指標を見る" }}
         related={[
+          { href: "/floor/terracotta/", label: "テラコッタの床とは" },
           { href: "/floor/tile/", label: "タイルのメンテナンス" },
           { href: "/know/slip-resistance/", label: "滑り抵抗係数（C.S.R）とは" },
           { href: "/know/floor-reform-subsidy/", label: "床リフォームの補助金" },
