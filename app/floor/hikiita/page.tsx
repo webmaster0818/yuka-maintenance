@@ -129,6 +129,7 @@ export default function HikiitaFlooringPage() {
         primary={{ href: "/know/flooring-types/", label: "フローリングの種類を比べる" }}
         secondary={{ href: "/know/flooring-replacement/", label: "張り替えの費用を見る" }}
         related={[
+          { href: "/know/flooring-wood-species/", label: "フローリングの樹種12種の比較" },
           { href: "/floor/tsukiita/", label: "突板フローリングとは" },
           { href: "/floor/muku/", label: "無垢フローリングとは" },
           { href: "/maker/woodtec/", label: "朝日ウッドテックの床のお手入れ" },

@@ -106,6 +106,7 @@ export default function FloorSqueakPage() {
         primary={{ href: "/know/floor-symptoms/", label: "床の症状の切り分け方を見る" }}
         secondary={{ href: "/know/wax-types/", label: "床用ワックスの種類を見る" }}
         related={[
+          { href: "/trouble/floor-warping/", label: "フローリングの反りの原因と直し方" },
           { href: "/know/flooring-replacement/", label: "フローリング張り替えの費用" },
           { href: "/know/floor-symptoms/", label: "床の症状の切り分け方" },
           { href: "/know/heater-hot-carpet-floor/", label: "暖房器具とフローリング" },

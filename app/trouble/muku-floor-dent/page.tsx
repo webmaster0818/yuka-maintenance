@@ -112,6 +112,8 @@ export default function MukuFloorDentPage() {
         primary={{ href: "/service/scratch-repair/", label: "傷補修の内容を見る" }}
         secondary={{ href: "/know/muku-floor-care/", label: "無垢床の手入れを見る" }}
         related={[
+          { href: "/know/sugi-flooring-scratch/", label: "杉のフローリングと傷" },
+          { href: "/know/scratch-resistant-flooring/", label: "傷に強い床材の選び方" },
           { href: "/floor/muku/", label: "無垢フローリングとは" },
           { href: "/trouble/floor-splinter/", label: "フローリングのささくれの補修" },
           { href: "/know/floor-sanding/", label: "フローリングの研磨" },

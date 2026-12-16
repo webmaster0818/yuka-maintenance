@@ -128,6 +128,8 @@ export default function MukuFlooringPage() {
         primary={{ href: "/know/muku-floor-care/", label: "無垢フローリングの手入れを見る" }}
         secondary={{ href: "/know/flooring-types/", label: "フローリングの種類を見る" }}
         related={[
+          { href: "/know/flooring-wood-species/", label: "フローリングの樹種12種の比較" },
+          { href: "/trouble/floor-warping/", label: "フローリングの反りの原因と直し方" },
           { href: "/floor/uzukuri/", label: "浮造り（うづくり）フローリングとは" },
           { href: "/trouble/muku-floor-dent/", label: "無垢フローリングのへこみの直し方" },
           { href: "/floor/hikiita/", label: "挽き板フローリングとは" },

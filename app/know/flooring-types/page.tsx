@@ -114,6 +114,7 @@ export default function FlooringTypesPage() {
         primary={{ href: "/know/flooring-replacement/", label: "張り替えの費用を見る" }}
         secondary={{ href: "/know/floor-material-types/", label: "フローリング以外の床材も見る" }}
         related={[
+          { href: "/know/flooring-wood-species/", label: "フローリングの樹種12種の比較" },
           { href: "/floor/hikiita/", label: "挽き板フローリングとは" },
           { href: "/floor/muku/", label: "無垢フローリングとは" },
           { href: "/floor/tsukiita/", label: "突板フローリングとは" },

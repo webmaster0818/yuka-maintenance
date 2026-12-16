@@ -141,6 +141,7 @@ export default function FloorCrackPage() {
         primary={{ href: "/know/floor-symptoms/", label: "床の症状の切り分け方を見る" }}
         secondary={{ href: "/know/heater-hot-carpet-floor/", label: "暖房器具と床の注意を見る" }}
         related={[
+          { href: "/trouble/floor-warping/", label: "フローリングの反りの原因と直し方" },
           { href: "/know/floor-symptoms/", label: "床の症状の切り分け方" },
           { href: "/know/heater-hot-carpet-floor/", label: "ホットカーペット・暖房器具とフローリング" },
           { href: "/know/floor-water-damage/", label: "水こぼし・結露から床を守る" },

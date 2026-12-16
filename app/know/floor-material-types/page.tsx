@@ -116,6 +116,7 @@ export default function FloorMaterialTypesPage() {
         primary={{ href: "/know/flooring-replacement/", label: "張り替えの費用を見る" }}
         secondary={{ href: "/know/wax-or-coating/", label: "ワックスとコーティングの違いを見る" }}
         related={[
+          { href: "/know/scratch-resistant-flooring/", label: "傷に強い床材の選び方" },
           { href: "/know/cheap-flooring/", label: "安い床材の比較" },
           { href: "/floor/spc/", label: "SPCフローリングとは" },
           { href: "/floor/terracotta/", label: "テラコッタの床とは" },
