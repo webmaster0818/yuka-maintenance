@@ -115,6 +115,7 @@ export default function FlooringOverlayPage() {
         primary={{ href: "/know/flooring-replacement/", label: "フローリング張り替えの費用を見る" }}
         secondary={{ href: "/know/estimate-reading/", label: "見積書の読み方を見る" }}
         related={[
+          { href: "/know/cheap-flooring/", label: "安い床材の比較" },
           { href: "/know/floor-tile-overlay/", label: "フロアタイルの重ね貼り" },
           { href: "/trouble/floor-squeak/", label: "床がきしむ・鳴るとき" },
           { href: "/trouble/soundproof-floor-soft/", label: "防音フローリングがふわふわする" },

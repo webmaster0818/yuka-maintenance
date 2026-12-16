@@ -140,6 +140,7 @@ export default function FlooringReplacementPage() {
         primary={{ href: "/know/flooring-overlay/", label: "フローリングの重ね張りを見る" }}
         secondary={{ href: "/know/floor-sanding/", label: "床の研磨（サンディング）を見る" }}
         related={[
+          { href: "/know/cheap-flooring/", label: "安い床材の比較" },
           { href: "/know/flooring-types/", label: "フローリングの種類" },
           { href: "/know/soundproof-flooring/", label: "防音フローリングとは" },
           { href: "/know/tatami-to-flooring-diy/", label: "畳をフローリングにDIYで替える前に" },

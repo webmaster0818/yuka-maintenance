@@ -100,6 +100,9 @@ export default function MukuFloorCarePage() {
       primary={{ href: "/know/floor-sanding/", label: "フローリングの研磨について見る" }}
       secondary={{ href: "/floor/flooring/", label: "フローリングのガイドを見る" }}
       related={[
+        { href: "/floor/uzukuri/", label: "浮造り（うづくり）フローリングとは" },
+        { href: "/trouble/floor-splinter/", label: "フローリングのささくれの補修" },
+        { href: "/trouble/muku-floor-dent/", label: "無垢フローリングのへこみの直し方" },
         { href: "/floor/muku/", label: "無垢フローリングとは（メリット・デメリット）" },
         { href: "/floor/tsukiita/", label: "突板フローリングの手入れ" },
         { href: "/know/no-wax-floor/", label: "ワックス不可の床材" },

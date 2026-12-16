@@ -132,6 +132,7 @@ export default function FloorTileOverlayPage() {
         primary={{ href: "/know/flooring-overlay/", label: "フローリングの重ね張りを見る" }}
         secondary={{ href: "/floor/chemical-floor/", label: "Pタイル・長尺シートの手入れを見る" }}
         related={[
+          { href: "/floor/spc/", label: "SPCフローリングとは" },
           { href: "/know/flooring-overlay/", label: "フローリングの重ね張り" },
           { href: "/know/flooring-replacement/", label: "フローリングの張り替え" },
           { href: "/floor/chemical-floor/", label: "Pタイル・長尺シート" },

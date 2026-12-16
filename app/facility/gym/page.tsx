@@ -138,6 +138,7 @@ export default function GymPage() {
         primary={{ href: "/know/floor-sanding/", label: "フローリングの研磨を見る" }}
         secondary={{ href: "/facility/school-nursery/", label: "学校・保育園の床清掃を見る" }}
         related={[
+          { href: "/trouble/floor-splinter/", label: "フローリングのささくれの補修" },
           { href: "/facility/school-nursery/", label: "学校・保育園の床清掃" },
           { href: "/facility/office/", label: "オフィスの床清掃" },
           { href: "/know/urethane-coating/", label: "床のウレタンコーティング" },
