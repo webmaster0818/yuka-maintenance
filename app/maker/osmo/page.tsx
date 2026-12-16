@@ -98,7 +98,7 @@ export default function OsmoMakerPage() {
             paras: [
               "オスモカラーは浸透型の塗料で、植物ワックスで手入れをする仕上げです。業者のワックスがけやフロアコーティングは、樹脂の膜を床の上につくる作業が中心のため、同じ床に重ねてよいかを先に確認します。",
               <>
-                ワックスメーカーのリンレイは、学校の木床向けの手順書で「油加工された木床や油性ワックスなどロウを主成分としたワックスが塗られた木床の場合、樹脂ワックスを塗ることはできません。」と記載しています。オスモカラーの製品チラシにも、造膜型の塗料が塗られている場合は塗膜を完全に除去してから塗装するよう記載があります。
+                ワックスメーカーのリンレイは、フローリング用の樹脂ワックス「ハイテクフローリングコート」の使えない素材に、油加工された床（オイルステイン・ロウ仕上げ等）と、水性・乳化性・油性ワックスが塗布された床を挙げています。学校用の樹脂ワックス「スクールタフ」も、ろうやオイルステインで仕上げられた床には使えないとしています。オスモカラーの製品チラシにも、造膜型の塗料が塗られている場合は塗膜を完全に除去してから塗装するよう記載があります。
               </>,
             ],
             list: [
@@ -150,7 +150,8 @@ export default function OsmoMakerPage() {
           { label: "オスモ＆エーデル フロアークリアー製品チラシ（PDF）", href: "https://osmo-edel.jp/wp/wp-content/uploads/floor_clear202102.pdf", checked: "2026年11月1日" },
           { label: "オスモ＆エーデル #3032 床／クリアー仕上げ 標準塗装仕様書（PDF）", href: "https://osmo-edel.jp/wp/wp-content/uploads/no3032_4.pdf", checked: "2026年11月1日" },
           { label: "オスモ＆エーデル「学校・幼稚園の木製フローリング再生」", href: "https://osmo-edel.jp/lp/flooring-repair/", checked: "2026年11月1日" },
-          { label: "リンレイ「【木床教室のそうじ】初めての樹脂ワックス塗布」（PDF）", href: "https://www.rinrei.co.jp/prouse_dl/virtual_maintenance_labo/school_cleaning_point/school_point_4.pdf", checked: "2026年11月1日" },
+          { label: "リンレイ「ハイテクフローリングコート」（業務用）", href: "https://www.rinrei.co.jp/prouse/pro_care/floor_wax/wood_floor/high_technology_flooring_coat.html", checked: "2026年12月16日" },
+          { label: "リンレイ「スクールタフ」（学校用樹脂ワックス）", href: "https://www.rinrei.co.jp/prouse/pro_care/floor_wax/school_maintenance/school_tough.html", checked: "2026年12月16日" },
         ]}
       />
     </>

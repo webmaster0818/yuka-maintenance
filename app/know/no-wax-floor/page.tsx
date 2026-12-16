@@ -61,7 +61,7 @@ export default function NoWaxFloorPage() {
               ["パナソニック", "ワックス不要の商品（木質床材）", "ワックスがけをしなくても美しさが長持ちするとしています。ワックスもかけられますが、床材表面の塗膜性能は発揮できなくなるとしています。"],
               ["LIXIL", "特殊加工化粧床材（2016年1月発行の取扱説明書）", "表面に汚れが付着しにくい特殊処理を施しているため、ワックスがけは不要としています。ワックスがけをすると表面がワックスの性能になり、本来の性能を損なう場合があるとしています。"],
             ],
-            caption: "出典は本ページ末尾に記載しています。ワックスをかけられる製品でも、使用するワックスは各メーカーの指定・推奨品を確認してください。",
+            caption: "出典は本ページ末尾に記載しています。ワックスをかけられる製品でも、使用するワックスは各メーカーの指定・推奨品を確認してください。朝日ウッドテックはロウタイプ（水性・乳化性・油性）、パナソニックはロウタイプ・油性タイプを使用しないよう案内しています。",
           },
         },
         {
@@ -98,7 +98,7 @@ export default function NoWaxFloorPage() {
           heading: "床の外観から見分けられるか",
           paras: [
             "今回確認した永大産業・朝日ウッドテック・パナソニック・LIXILの公式の案内には、床の見た目や艶でワックスの要否を見分ける方法は示されていません。永大産業は使用中のフローリングを施工店などに確認するよう案内し、朝日ウッドテックは商品名ごとに塗装の種類を掲載しています。",
-            "艶の有無だけで判断してワックスを塗ると、ワックス禁止製品や防滑塗装品で不具合や性能の低下につながるおそれがあります。品番か商品名を確かめてから判断してください。",
+            "永大産業は、ワックス禁止製品にワックスを塗布したり、水分の多い手入れをしたりすると、膨れやはがれなどのおそれがあるとしています。艶の有無だけで判断せず、品番か商品名を確かめてください。",
           ],
         },
         {
@@ -119,7 +119,7 @@ export default function NoWaxFloorPage() {
         {
           heading: "無垢材の床は仕上げの種類で手入れが異なります",
           paras: [
-            "永大産業は、表面の仕様（天然木・シート）や塗装によって、使用上の注意とお手入れが異なると案内しています。無垢材の床も、オイル仕上げかウレタン塗装などの仕上げかによって手入れの方法が変わります。",
+            "永大産業は、表面の仕様（天然木・シート）や塗装によって、使用上の注意とお手入れが異なると案内しています。ワックスメーカーのリンレイも、フローリング用の樹脂ワックス「ハイテクフローリングコート」について、油加工された床（オイルステイン・ロウ仕上げ等）には使えないとしています。無垢材の床は、ワックスを選ぶ前に表面の仕上げを確認してください。",
           ],
           note: (
             <>
@@ -139,10 +139,11 @@ export default function NoWaxFloorPage() {
         { href: "/cost/price/", label: "料金相場" },
       ]}
       sources={[
-        { label: "永大産業（EIDAI）「木質フローリング快適生活マニュアル」（お手入れについて）", href: "https://www.eidai.com/contact/oteire/pdf/K1892609.pdf", checked: "2026年10月22日" },
-        { label: "朝日ウッドテック公式サイト「フリーワックス」", href: "https://www.woodtec.co.jp/maintenance/index04/", checked: "2026年10月22日" },
-        { label: "パナソニック「木質床材・フローリングのお手入れ（お掃除）」", href: "https://sumai.panasonic.jp/support/care/floor/01/", checked: "2026年10月22日" },
-        { label: "LIXIL「リビング建材床材 特殊加工化粧床材 ご愛用のしおり」（2016年1月5日発行）", href: "https://assets.lixil.com/content/dam/lixil-assets/manual/oldmpi/2016/MDD_870032.pdf", checked: "2026年10月22日" },
+        { label: "永大産業（EIDAI）「木質フローリング快適生活マニュアル」（お手入れについて）", href: "https://www.eidai.com/contact/oteire/pdf/K1892609.pdf", checked: "2026年12月16日" },
+        { label: "朝日ウッドテック公式サイト「フリーワックス」", href: "https://www.woodtec.co.jp/maintenance/index04/", checked: "2026年12月16日" },
+        { label: "パナソニック「木質床材・フローリングのお手入れ（お掃除）」", href: "https://sumai.panasonic.jp/support/care/floor/01/", checked: "2026年12月16日" },
+        { label: "リンレイ「ハイテクフローリングコート」（業務用）", href: "https://www.rinrei.co.jp/prouse/pro_care/floor_wax/wood_floor/high_technology_flooring_coat.html", checked: "2026年12月16日" },
+        { label: "LIXIL「リビング建材床材 特殊加工化粧床材 ご愛用のしおり」（2016年1月5日発行）", href: "https://assets.lixil.com/content/dam/lixil-assets/manual/oldmpi/2016/MDD_870032.pdf", checked: "2026年12月16日" },
       ]}
     />
   );
