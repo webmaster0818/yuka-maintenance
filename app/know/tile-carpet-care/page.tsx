@@ -79,11 +79,10 @@ export default function TileCarpetCarePage() {
           {
             heading: "シミの落とし方",
             list: [
-              "付いたらすぐ、乾いた布で水分を吸い取る。リンレイは、古くなったシミは変質して除去しにくくなるため早めの処置が必要とし、3日以内の処理を目安に挙げています",
+              "付いたらすぐ、乾いた布で水分を吸い取る。リンレイは、古くなったシミは変質して除去しにくくなるため早めの処置が必要としています",
               "シミの外側から内側へ向かって拭く。田島ルーフィングとリンレイに共通する方法です",
               "コーヒー・紅茶は、水で洗った後、水に酢を加えた弱酸性の液で拭く（田島ルーフィング）",
               "コーラ・ジュースは、アンモニア水かほう酸で拭き、中性洗剤入りのぬるま湯を使う（田島ルーフィング）",
-              "牛乳や血液などのたんぱく質を含む汚れには熱を加えない（リンレイ）",
               "カーペット専用の洗剤を使うときは、霧吹きで付けて乾いた布に吸い取らせる（サンゲツ）",
             ],
             after: [
@@ -133,8 +132,7 @@ export default function TileCarpetCarePage() {
           { label: "田島ルーフィング「タピス プレーヌII」メンテナンス", href: "https://flooring.tajima.jp/maintenance/67", checked: CHECKED },
           { label: "サンゲツ「カーペットタイル メンテナンスガイド」（PDF）", href: "https://contents.sangetsu.co.jp/doc/technical-data/%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9_%E3%82%AB%E3%83%BC%E3%83%9A%E3%83%83%E3%83%88%E3%82%BF%E3%82%A4%E3%83%AB.pdf", checked: CHECKED },
           { label: "サンゲツ「カーペット 部分汚れ・シミの取り方」（PDF）", href: "https://contents.sangetsu.co.jp/doc/technical-data/%E3%82%AB%E3%83%BC%E3%83%9A%E3%83%83%E3%83%88_%E6%B1%9A%E3%82%8C%E3%81%AE%E8%90%BD%E3%81%A8%E3%81%97%E6%96%B9.pdf", checked: CHECKED },
-          { label: "リンレイ「RCC シミトリクリーナー（マルチタイプ）」", href: "https://www.rinrei.co.jp/prouse/pro_care/carpet_maintenance/carpet_care/rcc_stain_remover.html", checked: "2026年12月16日" },
-          { label: "リンレイ「カーペットのシミ取り」（PDF）", href: "https://www.rinrei.co.jp/prouse_dl/virtual_maintenance_labo/floor_maintenance/carpet_a_2.pdf", checked: CHECKED },
+          { label: "リンレイ「RCC シミトリクリーナー（マルチタイプ）」", href: "https://www.rinrei.co.jp/prouse/pro_care/carpet_maintenance/carpet_care/rcc_stain_remover.html", checked: "2026年12月17日" },
         ]}
       />
     </>

@@ -74,7 +74,7 @@ const sources = [
   { label: "消費者庁「雑貨工業品品質表示規程（三十 住宅用又は家具用のワックス）」", href: "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_07/item_030.html", checked: "2026年12月9日" },
   { label: "パナソニック「木質床材・フローリングのお手入れ（お掃除）」", href: "https://sumai.panasonic.jp/support/care/floor/01/", checked: "2026年12月9日" },
   { label: "東リ 床材FAQ「複層ビニル床タイルのメンテナンスでは、ワックスが必要でしょうか」", href: "https://www.toli.co.jp/faq/floor/32.html", checked: "2026年11月13日" },
-  { label: "株式会社リンレイ「オール」", href: "https://www.rinrei.co.jp/home_care/wax/02/all.html", checked: "2026年12月9日" },
+  { label: "株式会社リンレイ「オール」", href: "https://www.rinrei.co.jp/home_care/wax/02/all.html", checked: "2026年12月17日" },
 ];
 
 const faqLd = {
@@ -136,7 +136,7 @@ export default function WaxTypesPage() {
 
         <div className="bg-amber-50 border border-amber-200 rounded-lg px-4 py-3 text-sm text-amber-900 mb-8">
           <strong>先に前提:</strong>{" "}
-          ここで扱うのは一般的な分類の考え方です。実際の性能・使用方法・適合する床材は製品ごとに異なります。数値としての持ちや乾燥の目安は製品や条件によって変わるため、当ページでは示しません。必ず製品の表示とメーカーの案内、施工する業者の説明で確認してください。
+          ここで扱うのは一般的な分類の考え方です。実際の性能・使用方法・適合する床材は製品ごとに異なります。持ちや乾燥の目安も、製品や条件によって変わります。必ず製品の表示とメーカーの案内、施工する業者の説明で確認してください。
         </div>
 
         {/* H2-1 */}
@@ -160,7 +160,7 @@ export default function WaxTypesPage() {
               },
               {
                 t: "油性",
-                b: "ろう・油脂・合成樹脂などを成分とするもので、水性・乳化性のどちらにも当たらないものです。においや換気の扱いが水性と異なるため、製品の使用上の注意を確認します。",
+                b: "ろう・油脂・合成樹脂などを成分とするもので、水性・乳化性のどちらにも当たらないものです。使える床材と換気について、製品の使用上の注意を確認します。",
               },
             ].map((x) => (
               <div key={x.t} className="bg-[#FFFBEB] rounded-lg p-4 border border-[#F0ECE8]">
@@ -177,17 +177,17 @@ export default function WaxTypesPage() {
         {/* H2-2 */}
         <div className="bg-white border border-[#D6D3D1] rounded-xl p-5 mb-6">
           <h2 className="text-lg font-bold text-[#1C1917] mb-3">
-            水性樹脂タイプが住宅で広く使われる背景
+            水性（樹脂系）の家庭用ワックスの使い方（リンレイ「オール」の例）
           </h2>
           <p className="text-sm text-[#57534E] leading-relaxed mb-3">
-            住宅の床向けに案内される製品では、水性の樹脂タイプが選ばれることが多くなっています。理由として挙げられるのは次のような点です。
+            種類が「水性(樹脂系)」の「オール」について、リンレイは製品ページで次のように案内しています。
           </p>
           <ul className="space-y-2 text-sm text-[#57534E]">
             {[
-              "溶剤を主体とする製品に比べ、作業中のにおいの負担が小さいと案内されることが多い",
-              "住宅で一般的なフローリングやクッションフロアを適用対象に含む製品が多い",
-              "汚れてきたときに、専用の剥離剤で膜ごと取り除く前提で設計された製品がある",
-              "重ね塗りのしかたが製品側で案内されており、手順を確認しやすい",
+              "床用洗剤で汚れや油分を拭き取り、水拭きして乾かしてから、薄くムラなく塗り広げる",
+              "乾燥時間は約30分で、ツヤ出しのためのから拭きは不要。初めて塗るときは合計2回塗る",
+              "塗りムラやひどい汚れは、別売の「オール床クリーナー」でワックスを落としてから塗り直す",
+              "換気をよくして使い、床暖房は電源を切って床面が冷めてから塗る。乾くまで床暖房は使わない",
             ].map((t) => (
               <li key={t} className="flex items-start gap-2">
                 <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4 text-[#92400E] mt-0.5 shrink-0" viewBox="0 0 20 20" fill="currentColor">
@@ -198,7 +198,7 @@ export default function WaxTypesPage() {
             ))}
           </ul>
           <p className="text-xs text-[#78716C] mt-3">
-            ただし「水性だから安心」という意味ではありません。水分に弱い床材や、継ぎ目から水が入りやすい床では扱いに注意が必要です。
+            床の表面処理によっては、質感が変わったり密着しなかったりするものがあります。リンレイは、目立たない所で試すか、床材メーカーに確認してから使うよう案内しています。
           </p>
         </div>
 
