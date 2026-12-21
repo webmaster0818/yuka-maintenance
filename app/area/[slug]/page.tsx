@@ -444,6 +444,7 @@ export default async function AreaPage({ params }: Props) {
               { href: "/know/wax-price-official/", label: "ワックスがけ料金の比較" },
               { href: "/know/store-office-floor/", label: "店舗・事務所の床清掃" },
               { href: "/know/floor-sanding/", label: "フローリングの研磨" },
+              { href: "/trouble/cushion-floor-mold/", label: "クッションフロアのカビの相談先" },
             ]}
           />
         </div>

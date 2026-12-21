@@ -131,7 +131,8 @@ export default function FloorMoldPage() {
               <>
                 水こぼしや結露から床を守る方法は<Link href="/know/floor-water-damage/" className="underline">フローリングの水こぼし・結露の対策</Link>、
                 トイレ・洗面所の床は<Link href="/know/toilet-sanitary-floor/" className="underline">トイレ・洗面所の床のお手入れ</Link>、
-                畳のカビは<Link href="/know/tatami-care/" className="underline">畳のお手入れ</Link>にまとめています。
+                畳のカビは<Link href="/know/tatami-care/" className="underline">畳のお手入れ</Link>、
+                クッションフロアのカビを業者に頼むかどうかと賃貸での費用負担は<Link href="/trouble/cushion-floor-mold/" className="underline">クッションフロアのカビの相談先</Link>にまとめています。
               </>
             ),
           },
