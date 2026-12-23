@@ -115,7 +115,7 @@ export default function CarpetCleaningPage() {
             ],
             note: (
               <>
-                日常の手入れは<Link href="/floor/carpet/" className="underline">カーペットのガイド</Link>をご覧ください。
+                日常の手入れは<Link href="/floor/carpet/" className="underline">カーペットのガイド</Link>をご覧ください。おそうじ本舗については、エアコンの作業でカーペットに汚水がかかったという声を含め、<Link href="/review/osoujihonpo/" className="underline">利用者の声の集計</Link>をまとめています。
               </>
             ),
           },

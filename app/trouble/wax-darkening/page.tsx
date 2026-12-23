@@ -83,7 +83,7 @@ export default function WaxDarkeningPage() {
             ],
             note: (
               <>
-                業者に頼むかの判断は<Link href="/know/stripping-decision/" className="underline">剥離の判断</Link>、作業内容は<Link href="/service/stripping-wash/" className="underline">剥離洗浄</Link>をご覧ください。
+                業者に頼むかの判断は<Link href="/know/stripping-decision/" className="underline">剥離の判断</Link>、作業内容は<Link href="/service/stripping-wash/" className="underline">剥離洗浄</Link>をご覧ください。おそうじ本舗のハクリ＆ワックスは20帖で約7時間が目安とされ、傷の多い床の仕上がりに触れた声とあわせて<Link href="/review/osoujihonpo/" className="underline">おそうじ本舗の口コミ・評判</Link>に載せています。
               </>
             ),
           },

@@ -104,7 +104,7 @@ export default function WaxPriceOfficialPage() {
           ],
           note: (
             <>
-              メニュー名ごとの作業内容は<Link href="/know/floor-cleaning-menu/" className="underline">床クリーニングの作業内容</Link>、見積書の確認方法は<Link href="/know/estimate-reading/" className="underline">見積書の読み方</Link>で解説しています。
+              メニュー名ごとの作業内容は<Link href="/know/floor-cleaning-menu/" className="underline">床クリーニングの作業内容</Link>、見積書の確認方法は<Link href="/know/estimate-reading/" className="underline">見積書の読み方</Link>で解説しています。おそうじ本舗に頼む場合に別途かかることがある駐車料金や遠方の交通費は、<Link href="/review/osoujihonpo/" className="underline">おそうじ本舗の口コミ・評判</Link>の「利用前の注意点」で確認できます。
             </>
           ),
         },

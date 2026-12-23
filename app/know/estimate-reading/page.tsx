@@ -184,7 +184,7 @@ export default function EstimateReadingPage() {
             ))}
           </div>
           <p className="text-xs text-[#78716C] mt-3">
-            依頼するときの言い方としては「作業の工程ごとに行を分けた見積書を出していただけますか」と伝えると、意図が伝わりやすくなります。
+            依頼するときの言い方としては「作業の工程ごとに行を分けた見積書を出していただけますか」と伝えると、意図が伝わりやすくなります。フランチャイズの会社では作業する店舗が地域ごとに違うため、<Link href="/review/osoujihonpo/" className="text-[#92400E] underline">おそうじ本舗の利用者の声と注意点</Link>のように、店舗へ確かめる項目を先に見ておく方法もあります。
           </p>
         </div>
 

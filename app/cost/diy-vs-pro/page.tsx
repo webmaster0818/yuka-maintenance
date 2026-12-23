@@ -224,7 +224,7 @@ export default function DiyVsProPage() {
             <strong className="text-[#1C1917]">日常的な軽いメンテナンスはDIYで対応できます。</strong>ただし、フロアコーティング・大理石の研磨・剥離洗浄・深い傷の補修などは、専門技術と機器が必要なためプロへの依頼をおすすめします。
           </p>
           <p className="text-sm text-[#57534E] leading-relaxed">
-            特に高級床材や賃貸の原状回復など、失敗が許されない場面では、損害賠償保険に加入した専門業者への依頼をおすすめします。
+            特に高級床材や賃貸の原状回復など、失敗が許されない場面では、損害賠償保険に加入した専門業者への依頼をおすすめします。自分での作業がうまくいかず業者に頼んだ方の声は、<Link href="/review/osoujihonpo/" className="text-[#92400E] underline">おそうじ本舗の床・ワックスの口コミ</Link>に掲載しています。
           </p>
         </div>
 

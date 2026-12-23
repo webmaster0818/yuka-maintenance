@@ -210,7 +210,7 @@ export default function StrippingDecisionPage() {
             </table>
           </div>
           <p className="text-xs text-[#78716C] mt-3">
-            どれが適しているかは床の状態と目的で変わります。金額だけで比べず、作業後に何がどう変わるのかを説明してもらったうえで選んでください。
+            どれが適しているかは床の状態と目的で変わります。金額だけで比べず、作業後に何がどう変わるのかを説明してもらったうえで選んでください。剥離を頼んだ人の感想を読みたい場合は、<Link href="/review/osoujihonpo/" className="text-[#92400E] underline">おそうじ本舗の口コミ・評判</Link>に、剥離洗浄ワックスを利用した方の声を公式サイトから引用しています。
           </p>
         </div>
 

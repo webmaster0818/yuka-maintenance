@@ -112,7 +112,7 @@ export default function VinylTileWaxPage() {
           ],
           note: (
             <>
-              ワックスの種類の違いは<Link href="/know/wax-types/" className="underline">床用ワックスの種類と選び方</Link>をご覧ください。
+              ワックスの種類の違いは<Link href="/know/wax-types/" className="underline">床用ワックスの種類と選び方</Link>をご覧ください。塩ビ系の床へのフロアコーティングについて、おそうじ本舗は種類によって施工できない場合があると案内しており、詳細は<Link href="/review/osoujihonpo/" className="underline">おそうじ本舗の口コミ・評判</Link>のよくある質問にあります。
             </>
           ),
         },
