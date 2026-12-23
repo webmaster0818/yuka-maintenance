@@ -2,6 +2,8 @@ import Link from "next/link";
 import KnowArticle from "@/app/components/KnowArticle";
 
 const CHECKED = "2026年12月15日";
+// 申請期限・予算の状況を確認した日
+const STATUS_CHECKED = "2026年12月23日";
 
 const faqs = [
   {
@@ -10,7 +12,7 @@ const faqs = [
   },
   {
     q: "みらいエコ住宅2026事業の申請期限はいつですか？",
-    a: "公式サイトでは、交付申請は遅くとも2026年12月31日まで（予算上限に達した場合はその時点まで）とされています。交付申請の予約は2026年11月16日までで終わっています。工事の着手は2025年11月28日以降が対象です。申請は一般の方ではなく、登録された「みらいエコ住宅事業者」が行います。",
+    a: "公式サイトでは、交付申請は遅くとも2026年12月31日まで（予算上限に達した場合はその時点まで）とされています。交付申請の予約は2026年11月16日までで終わっています。交付申請は工事の完了・引渡しの後に行うため、年内に工事が終わる見込みかどうかを事業者にご確認ください。工事の着手は2025年11月28日以降が対象です。申請は一般の方ではなく、登録された「みらいエコ住宅事業者」が行います。",
   },
   {
     q: "介護保険で床材を替えられますか？",
@@ -52,7 +54,7 @@ export default function FloorReformSubsidyPage() {
             </p>
           </>
         }
-        notice={`このページは、国土交通省「住宅省エネ2026キャンペーン」「みらいエコ住宅2026事業」の公式サイトと、厚生労働省「介護保険における住宅改修」（いずれも${CHECKED}確認）をもとに、当サイトが整理したものです。補助の可否・金額は工事内容と申請時点の要件で決まります。工事を依頼する事業者と公式サイトで最新の情報をご確認ください。`}
+        notice={`このページは、国土交通省「住宅省エネ2026キャンペーン」「みらいエコ住宅2026事業」の公式サイトと、厚生労働省「介護保険における住宅改修」（申請期限と予算の状況は${STATUS_CHECKED}、ほかは${CHECKED}確認）をもとに、当サイトが整理したものです。補助の可否・金額は工事内容と申請時点の要件で決まります。工事を依頼する事業者と公式サイトで最新の情報をご確認ください。`}
         sections={[
           {
             heading: "床リフォームで使える主な制度",
@@ -105,7 +107,7 @@ export default function FloorReformSubsidyPage() {
             steps: [
               { title: "工事の着手は2025年11月28日以降", body: "工事請負契約の後に着手したものが対象です。契約前に着手した工事は補助の対象になりません。" },
               { title: "申請は登録事業者が行う", body: "一般の方は申請できません。登録された「みらいエコ住宅事業者」（工事施工業者など）が交付申請を行い、補助金を契約代金に充てるなどの方法で施主に還元します。" },
-              { title: "交付申請は遅くとも2026年12月31日まで", body: "予算上限に達した場合は、その時点で受付が終わります。住宅省エネ2026キャンペーンの公式サイトでは、リフォームの予算に対する補助金申請額の割合を毎日公表しており、2026年12月14日時点では21％でした。交付申請の予約は2026年11月16日までで終わっています。" },
+              { title: "交付申請は遅くとも2026年12月31日まで", body: "交付申請は、工事の完了と引渡し、工事費の精算の後に行います。予算上限に達した場合は、その時点で受付が終わります。住宅省エネ2026キャンペーンの公式サイトでは、リフォームの予算に対する補助金申請額の割合を毎日公表しており、2026年12月23日時点では26％でした。交付申請の予約は2026年11月16日までで終わっています。" },
               { title: "工事写真を撮っておく", body: "床の断熱改修は工事中の写真、バリアフリー改修は工事前後の写真が必要です。撮影を忘れた場合、補助金の交付を受けられないことがあります。" },
             ],
           },
@@ -155,11 +157,12 @@ export default function FloorReformSubsidyPage() {
           { href: "/cost/price/", label: "床メンテナンスの料金相場" },
         ]}
         sources={[
-          { label: "国土交通省「住宅省エネ2026キャンペーン」公式サイト", href: "https://jutaku-shoene2026.mlit.go.jp/", checked: CHECKED },
+          { label: "国土交通省「住宅省エネ2026キャンペーン」公式サイト", href: "https://jutaku-shoene2026.mlit.go.jp/", checked: STATUS_CHECKED },
           { label: "みらいエコ住宅2026事業「対象要件の詳細【リフォーム】」", href: "https://mirai-eco2026.mlit.go.jp/reform/", checked: CHECKED },
           { label: "みらいエコ住宅2026事業「躯体の断熱改修【リフォーム】」", href: "https://mirai-eco2026.mlit.go.jp/reform/point2.html", checked: CHECKED },
           { label: "みらいエコ住宅2026事業「バリアフリー改修【リフォーム】」", href: "https://mirai-eco2026.mlit.go.jp/reform/point6.html", checked: CHECKED },
-          { label: "みらいエコ住宅2026事業 公式サイト", href: "https://mirai-eco2026.mlit.go.jp/", checked: CHECKED },
+          { label: "みらいエコ住宅2026事業 公式サイト", href: "https://mirai-eco2026.mlit.go.jp/", checked: STATUS_CHECKED },
+          { label: "みらいエコ住宅2026事業「申請手続きの詳細【リフォーム】」", href: "https://mirai-eco2026.mlit.go.jp/reform/application.html", checked: STATUS_CHECKED },
           { label: "厚生労働省「介護保険における住宅改修」（PDF）", href: "https://www.mhlw.go.jp/general/seido/toukatsu/suishin/dl/07.pdf", checked: CHECKED },
           { label: "住宅リフォーム推進協議会「地方公共団体における住宅リフォームに係わる支援制度検索サイト」", href: "https://www.j-reform.com/reform-support/", checked: CHECKED },
         ]}
