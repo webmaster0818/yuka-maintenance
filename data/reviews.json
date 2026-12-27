@@ -151,6 +151,26 @@
       {
         "href": "/ranking/",
         "label": "床メンテナンス業者の比較"
+      },
+      {
+        "href": "/know/floor-cleaning-menu/",
+        "label": "床クリーニングで頼める作業（洗浄・ワックス・剥離）の違い"
+      },
+      {
+        "href": "/know/stripping-decision/",
+        "label": "剥離洗浄をすすめられた時の判断とリスク"
+      },
+      {
+        "href": "/know/estimate-reading/",
+        "label": "床の見積書の読み方（「一式」と単位）"
+      },
+      {
+        "href": "/review/duskin/",
+        "label": "ダスキンの運営会社と床の作業"
+      },
+      {
+        "href": "/review/saniclean/",
+        "label": "サニクリーンの評判と床の作業"
       }
     ]
   },
