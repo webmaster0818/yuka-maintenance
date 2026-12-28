@@ -103,7 +103,7 @@ export default function FlooringCleaningPage() {
             ],
             note: (
               <>
-                汚れの種類別の落とし方は<Link href="/trouble/floor-stain-removal/" className="underline">フローリングのシミ・汚れの落とし方</Link>をご覧ください。
+                汚れの種類別の落とし方は<Link href="/trouble/floor-stain-removal/" className="underline">フローリングのシミ・汚れの落とし方</Link>、キッチンの油汚れは<Link href="/know/kitchen-floor-cleaning/" className="underline">キッチンの床掃除</Link>をご覧ください。
               </>
             ),
           },
