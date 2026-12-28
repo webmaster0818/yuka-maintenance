@@ -47,7 +47,7 @@ export default function WaxSpotRepairPage() {
             </p>
           </>
         }
-        notice="このページはリンレイ公式の「ワックス製品について」のよくある質問と製品ページ（いずれも2026年12月6日確認）をもとにしています。"
+        notice="このページはリンレイ公式の「ワックス製品について」のよくある質問と製品ページ、国土交通省の「建築保全業務共通仕様書 令和5年版」（いずれも2026年12月28日確認）をもとにしています。"
         sections={[
           {
             heading: "症状と対処（リンレイの案内）",
@@ -76,7 +76,8 @@ export default function WaxSpotRepairPage() {
             list: [
               "「ワックスはがし上手」「オール床クリーナー」は、白木など水がしみこむ床や、他社ワックスを使用した床には使えないとしています。",
               "床材メーカーの中には、剥離剤を使用しないよう案内しているところがあります（ノダ・ウッドワン）。先にメーカーの案内を確認してください。",
-              "何層にも重なった膜をまとめて落とす作業は、業者の剥離洗浄の対象です。",
+              "「ワックスはがし上手」は、先に目立たない部分で変色やシミにならないことを確かめてから使います。一度で取りきれない場合は、同じ作業を繰り返します（リンレイ）。",
+              "国土交通省の「建築保全業務共通仕様書」では、剥離剤を使う剥離洗浄は、ビニル床タイルなどの弾性床と、石・陶磁器質タイルなどの硬質床の作業として定められています。木製床（ウレタン樹脂ワニス塗りのフローリング）の洗浄は表面洗浄だけで、剥離洗浄の項目はありません。フローリングを広くはがす場合は、先に床材メーカーへ剥離剤の可否を確認してください。",
             ],
             note: (
               <>
@@ -109,9 +110,10 @@ export default function WaxSpotRepairPage() {
           { href: "/maker/noda/", label: "ノダの床材のお手入れ" },
         ]}
         sources={[
-          { label: "株式会社リンレイ「ワックス製品について」のよくある質問", href: "https://www.rinrei.co.jp/home_care/question/", checked: "2026年12月6日" },
-          { label: "株式会社リンレイ「ワックスはがし上手」", href: "https://www.rinrei.co.jp/home_care/wax/06/hagashi_jouzu.html", checked: "2026年12月6日" },
-          { label: "株式会社リンレイ「オール床クリーナー」", href: "https://www.rinrei.co.jp/home_care/wax/06/allyukacleaner.html", checked: "2026年12月6日" },
+          { label: "株式会社リンレイ「ワックス製品について」のよくある質問", href: "https://www.rinrei.co.jp/home_care/question/", checked: "2026年12月28日" },
+          { label: "株式会社リンレイ「ワックスはがし上手」", href: "https://www.rinrei.co.jp/home_care/wax/06/hagashi_jouzu.html", checked: "2026年12月28日" },
+          { label: "株式会社リンレイ「オール床クリーナー」", href: "https://www.rinrei.co.jp/home_care/wax/06/allyukacleaner.html", checked: "2026年12月28日" },
+          { label: "国土交通省「建築保全業務共通仕様書 令和5年版」第4編 清掃（PDF）", href: "https://www.mlit.go.jp/gobuild/content/001707660.pdf", checked: "2026年12月28日" },
           { label: "株式会社ノダ「床材についてのよくあるご質問」", href: "https://www.noda-co.jp/support/faq/floor/", checked: "2026年11月3日" },
           { label: "ウッドワン「木質床材お手入れマニュアル」（床材全般・PDF）", href: "https://www.woodone.co.jp/static/digitalcatalog/pdf/461_F-AL.pdf", checked: "2026年11月3日" },
         ]}
