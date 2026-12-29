@@ -10,7 +10,15 @@ const faqs = [
   },
   {
     q: "フローリングのワックスに業務用の剥離剤を使えますか？",
-    a: "リンレイの「クリアー Z」「NEW ギガジェット」「がってん！2」「ドラゴンリムーバー 2」は、木質系の床材に適さないと表示されています。床材メーカーの案内を確認してください。",
+    a: "リンレイの「クリアー Z」「NEW ギガジェット」「がってん！2」「ドラゴンリムーバー 2」は、木質系の床材に適さないと表示されています。リンレイは、剥離剤を木製のフローリングに使うと塗装を傷め、変色や反り、膨れの原因になるとしています。樹脂塗装のフローリングには、家庭用の「ワックスはがし上手」か「オール床クリーナー」が案内されています。",
+  },
+  {
+    q: "剥離剤の代わりに使えるものはありますか？",
+    a: "樹脂塗装のフローリングに塗ったリンレイの樹脂ワックスであれば、床用洗剤の「オール床クリーナー」の原液でもはがせます。塗り広げて1〜2分置き、スポンジでこすり落とした後、水拭きを3回以上行います。無垢の白木はアルカリで変色するため使えません。",
+  },
+  {
+    q: "剥離で出た汚水はどう処分しますか？",
+    a: "家庭でワックスをはがした汚水は、布や新聞紙に含ませて乾かし、燃えるごみとして出すようリンレイが案内しています。業務用の「クリアー Z」では、大量の希釈液や汚水は内容を明らかにしたうえで産業廃棄物処理業者に委託するとしています。",
   },
   {
     q: "「リンスフリー」の剥離剤は水拭きが不要ですか？",
@@ -45,11 +53,28 @@ export default function WaxRemoverPage() {
         lead={
           <>
             <p className="mb-3">ワックス剥離剤は、<strong>床の樹脂ワックスを取り除くための専用の薬剤</strong>です。アルカリ剤と溶剤を主成分とするものが多く、床用洗剤とは成分も目的も異なります。</p>
-            <p>選ぶときは、はがす力よりも先に<strong>床材に使えるか</strong>を確認します。リンレイの業務用の剥離剤には、フローリングやリノリウムに適さないと表示された製品が複数あります。</p>
+            <p>選ぶときは、はがす力よりも先に<strong>床材に使えるか</strong>を確認します。リンレイの製品では、Pタイルや長尺シートには「クリアー Z」などの業務用、リノリウムやゴム床には中性の「ECO-500」、樹脂塗装のフローリングには家庭用の「ワックスはがし上手」が候補になります。</p>
           </>
         }
-        notice="このページは、リンレイの製品情報、川島織物セルコンの資料、厚生労働省のマニュアル（いずれも2026年12月16日確認）をもとに、当サイトが整理したものです。製品の表示とSDS（安全データシート）を確認してから使用してください。"
+        notice="このページは、リンレイの製品情報、川島織物セルコンの資料、厚生労働省のマニュアル（2026年12月16日確認。リンレイは12月29日に再確認）、国土交通省の「建築保全業務共通仕様書 令和5年版」（2026年12月29日確認）をもとに、当サイトが整理したものです。製品の表示とSDS（安全データシート）を確認してから使用してください。"
         sections={[
+          {
+            heading: "床の種類から選ぶ剥離剤",
+            table: {
+              head: ["床", "候補になる製品（リンレイ）", "選ぶときの注意"],
+              rows: [
+                ["Pタイル、長尺シートなどの化学床（通常のワックス）", "クリアー Z、NEW ギガジェット、がってん！2", "広い面積では、1缶で作業できる面積と水拭きの回数も比べる"],
+                ["化学床（厚く重なった古いワックス）", "ドラゴンリムーバー 2", "10〜15倍に希釈する。標準は20倍"],
+                ["階段の蹴込み、什器の周り", "ステックリン", "ゼリー状で流れにくい。塗装面、無垢の木質面には使えない"],
+                ["リノリウム、ゴム床", "ECO-500", "中性タイプ。リノリウムでは緑または茶のパッドを使う。「リノフィットスーパー」で手入れしている床には使えない"],
+                ["樹脂塗装のフローリング、クッションフロア", "ワックスはがし上手（家庭用）", "白木など水がしみこむ床と、他社のワックスを塗った床には使えない"],
+              ],
+              caption: "用途と使えない床は、リンレイの製品ページの表示によります（2026年12月29日確認）。",
+            },
+            after: [
+              "リンレイは、他社のワックスをはがすときは十分な効果が出ない場合があるため、ワックスと同じメーカーの剥離剤を使うよう案内しています。塗ってあるワックスの製品名が分からない場合は、目立たない場所で試してから作業の範囲を広げます。",
+            ],
+          },
           {
             heading: "剥離剤7製品の希釈倍率と使えない床",
             tone: "amber",
@@ -65,7 +90,7 @@ export default function WaxRemoverPage() {
                 ["ドラゴンリムーバー 2", "高濃縮。厚く重なったワックス向け", "20倍（厚塗りは10〜15倍）", "約10mL（20倍希釈）", "木質系、リノリウム系、ゴム系"],
                 ["ステックリン", "ゼリー状。階段の蹴込みや什器の周り向け", "2〜3倍", "約100mL（3倍希釈）", "畳、カーペット、塗装面、無垢の木質面"],
                 ["ECO-500", "中性タイプ。リノリウムやゴム床にも使える", "5倍", "約40mL（5倍希釈）", "床材により変色することがある"],
-                ["ワックスはがし上手（家庭用）", "原液のまま専用スポンジで使う", "希釈しない", "約50mL", "製品ページの表示を確認"],
+                ["ワックスはがし上手（家庭用）", "原液のまま専用スポンジで使う", "希釈しない", "約50mL", "白木など水がしみこむ床、他社のワックスを使った床"],
               ],
               caption: "希釈倍率と使えない床は製品ページの記載によります。業務用の原液の量は、メーカーが示す標準使用量と施工面積（1缶18L・1本4L）から当サイトが計算した目安です。「クリアー Z」は製品ページに2通りの使用量の記載があるため、幅で示しています。",
             },
@@ -75,7 +100,7 @@ export default function WaxRemoverPage() {
             heading: "剥離剤を使う手順",
             tone: "green",
             after: [
-              "リンレイ「NEW ギガジェット」の手順です。水拭きの回数は製品によって異なり、「クリアー Z」は3回以上とされています。川島織物セルコンは自社のビニル床タイルについて、剥離剤を塗ってから約30分以内に汚水を回収するよう案内しています。",
+              "リンレイ「NEW ギガジェット」の手順です。水拭きの回数は製品によって異なり、「クリアー Z」は3回以上とされています。国土交通省の「建築保全業務共通仕様書」も、弾性床の剥離洗浄では3回以上の水拭きを行い、特記がなければワックスを3回塗るとしています。川島織物セルコンは自社のビニル床タイルについて、剥離剤を塗ってから約30分以内に汚水を回収するよう案内しています。",
             ],
             steps: [
               { title: "希釈する", body: "水または40℃以下の湯で希釈します。薬剤を後から入れると十分に混ざらないことがあるため、混ぜ方にも注意します。" },
@@ -135,14 +160,16 @@ export default function WaxRemoverPage() {
           { href: "/trouble/wax-darkening/", label: "ワックスの黒ずみ" },
         ]}
         sources={[
-          { label: "リンレイ 業務用製品「クリアー Z」", href: "https://www.rinrei.co.jp/prouse/pro_care/parting_agent/clear_z.html", checked: CHECKED },
-          { label: "リンレイ 業務用製品「NEW ギガジェット」", href: "https://www.rinrei.co.jp/prouse/pro_care/parting_agent/new_giga_jet.html", checked: CHECKED },
-          { label: "リンレイ 業務用製品「がってん！2」", href: "https://www.rinrei.co.jp/prouse/pro_care/parting_agent/gatten_2.html", checked: CHECKED },
-          { label: "リンレイ 業務用製品「ドラゴンリムーバー 2」", href: "https://www.rinrei.co.jp/prouse/pro_care/parting_agent/dragon_remover_2.html", checked: CHECKED },
-          { label: "リンレイ 業務用製品「ステックリン」", href: "https://www.rinrei.co.jp/prouse/pro_care/parting_agent/stick_clean.html", checked: CHECKED },
-          { label: "リンレイ 業務用製品「ECO-500」", href: "https://www.rinrei.co.jp/prouse/pro_care/environment_chemical/eco_500.html", checked: CHECKED },
-          { label: "リンレイ 家庭用製品「ワックスはがし上手」", href: "https://www.rinrei.co.jp/home_care/wax/06/hagashi_jouzu.html", checked: CHECKED },
-          { label: "リンレイ 業務用製品 よくあるご質問「洗剤・ハクリ剤製品について」", href: "https://www.rinrei.co.jp/prouse/faq/pro_care/faq_pc_2.html", checked: CHECKED },
+          { label: "リンレイ 業務用製品「クリアー Z」", href: "https://www.rinrei.co.jp/prouse/pro_care/parting_agent/clear_z.html", checked: "2026年12月29日" },
+          { label: "リンレイ 業務用製品「NEW ギガジェット」", href: "https://www.rinrei.co.jp/prouse/pro_care/parting_agent/new_giga_jet.html", checked: "2026年12月29日" },
+          { label: "リンレイ 業務用製品「がってん！2」", href: "https://www.rinrei.co.jp/prouse/pro_care/parting_agent/gatten_2.html", checked: "2026年12月29日" },
+          { label: "リンレイ 業務用製品「ドラゴンリムーバー 2」", href: "https://www.rinrei.co.jp/prouse/pro_care/parting_agent/dragon_remover_2.html", checked: "2026年12月29日" },
+          { label: "リンレイ 業務用製品「ステックリン」", href: "https://www.rinrei.co.jp/prouse/pro_care/parting_agent/stick_clean.html", checked: "2026年12月29日" },
+          { label: "リンレイ 業務用製品「ECO-500」", href: "https://www.rinrei.co.jp/prouse/pro_care/environment_chemical/eco_500.html", checked: "2026年12月29日" },
+          { label: "リンレイ 家庭用製品「ワックスはがし上手」", href: "https://www.rinrei.co.jp/home_care/wax/06/hagashi_jouzu.html", checked: "2026年12月29日" },
+          { label: "リンレイ 業務用製品 よくあるご質問「洗剤・ハクリ剤製品について」", href: "https://www.rinrei.co.jp/prouse/faq/pro_care/faq_pc_2.html", checked: "2026年12月29日" },
+          { label: "リンレイ 家庭用製品「「はくり剤・洗剤」のよくある質問」", href: "https://www.rinrei.co.jp/home_care/question/page02.html", checked: "2026年12月29日" },
+          { label: "国土交通省「建築保全業務共通仕様書 令和5年版」第4編 清掃（PDF）", href: "https://www.mlit.go.jp/gobuild/content/001707660.pdf", checked: "2026年12月29日" },
           { label: "川島織物セルコン「ビニル床タイルのメンテナンス」（PDF）", href: "https://www.kawashimaselkon.co.jp/assets/images/support/pdf/floor_vinyl_maintenance.pdf", checked: CHECKED },
           { label: "厚生労働省「ビルメンテナンス業におけるポリッシャーでの床洗浄作業 化学物質管理マニュアル」（PDF）", href: "https://www.mhlw.go.jp/content/11300000/01-1a-1_polisher.pdf", checked: CHECKED },
         ]}
