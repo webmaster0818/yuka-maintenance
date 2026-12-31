@@ -2,6 +2,7 @@ import Link from "next/link";
 import KnowArticle from "@/app/components/KnowArticle";
 
 const CHECKED = "2026年12月17日";
+const CHECKED_DEC = "2026年12月31日";
 
 const faqs = [
   {
@@ -45,7 +46,7 @@ export default function FloorWarpingPage() {
             <p><strong>すぐに削ったり、くぎで押さえたりすることは避けてください。</strong>削った後に含水率が変わると、板は再び変形します。先に、水漏れや床下の湿気がないかを確かめます。</p>
           </>
         }
-        notice={`このページは、北海道立総合研究機構 林産試験場の資料、日本複合・防音床材工業会の案内、フローリングの日本農林規格（いずれも${CHECKED}確認）をもとにしています。寸法の変化量は、資料の数値から当サイトが計算しました。`}
+        notice={`このページは、北海道立総合研究機構 林産試験場の資料、日本複合・防音床材工業会の案内、フローリングの日本農林規格（いずれも${CHECKED}確認）、国土交通省の公共建築改修工事標準仕様書（${CHECKED_DEC}確認）をもとにしています。寸法の変化量は、資料の数値から当サイトが計算しました。`}
         sections={[
           {
             heading: "反った向きから乾燥か湿気かを見分ける",
@@ -106,6 +107,25 @@ export default function FloorWarpingPage() {
             ),
           },
           {
+            heading: "反りが戻らないときの直し方（研磨・部分張り替え）",
+            paras: [
+              "国土交通省の「公共建築改修工事標準仕様書（令和7年版）」は、既存のフローリングを直す方法を次のように定めています。国の施設の改修工事に使う仕様書で、住宅の工事にそのまま当てはまるものではありません。",
+            ],
+            table: {
+              head: ["直し方", "仕様書の内容"],
+              rows: [
+                ["床を残して表面を研磨し、塗り替える", "対象は、単層フローリングと、表層のひき板が2mm以上の複合フローリング（A種）に限る。塗膜を除去し、粗い研磨紙から順に3段階で段差や傷を取る"],
+                ["傷んだ部分を撤去する", "丸のこなどで適切な寸法に切断し、はがし取る。残す部分は、必要に応じて釘を打ち直す。モルタル下地に張った床は、モルタルの部分ごとはつり取る"],
+                ["新しい板を張る", "壁・幅木・框・敷居との取合いには、必要に応じて、板の伸び縮みに備えた隙間を設ける。根太や下張りの床板に張る場合は、接着剤と釘を併用する"],
+                ["施工の条件と養生", "気温が5℃以下になると予想される場合は、暖房などで養生しない限り施工しない。施工後は、湿気と汚れを防ぎ、直射日光を避け、水がかからないように養生する"],
+              ],
+              caption: "国土交通省「公共建築改修工事標準仕様書（建築工事編）令和7年版」6章の床の撤去と11節をもとに、当サイトが要約・加工して作成。",
+            },
+            after: [
+              "表面が薄い突板の複合フローリングは、この仕様書では研磨して塗り替える方法の対象に入っていません。",
+            ],
+          },
+          {
             heading: "業者に相談する目安",
             tone: "green",
             list: [
@@ -136,8 +156,9 @@ export default function FloorWarpingPage() {
           { label: "北海道立総合研究機構 林産試験場「乾燥による木材の変形 －収縮異方性と水分傾斜－」（林産試だより2023年3月号・PDF）", href: "https://www.hro.or.jp/upload/8942/2303-1.pdf", checked: CHECKED },
           { label: "北海道立総合研究機構 林産試験場「床暖房に木質フローリングを使うためには」（林産試だより1997年10月号・PDF）", href: "https://www.hro.or.jp/upload/10139/26107003001.pdf", checked: CHECKED },
           { label: "北海道立総合研究機構 林産試験場「Q&A 床暖房用の単層フローリング」（林産試だより2005年3月号・PDF）", href: "https://www.hro.or.jp/upload/50367/1050304.pdf", checked: CHECKED },
-          { label: "日本複合・防音床材工業会 フローリングナビ「反り・突き上げ・目すき」", href: "https://jafma.gr.jp/maintenance/m09/", checked: CHECKED },
+          { label: "日本複合・防音床材工業会 フローリングナビ「反り・突き上げ・目すき」", href: "https://jafma.gr.jp/maintenance/m09/", checked: CHECKED_DEC },
           { label: "農林水産省「日本農林規格 JAS 1073 フローリング」（PDF）", href: "https://www.maff.go.jp/j/jas/jas_standard/attach/pdf/index-514.pdf", checked: CHECKED },
+          { label: "国土交通省「公共建築改修工事標準仕様書（建築工事編）令和7年版」6章11節 フローリング張りほか（PDF）", href: "https://www.mlit.go.jp/gobuild/content/001888823.pdf", checked: CHECKED_DEC },
         ]}
       />
     </>
