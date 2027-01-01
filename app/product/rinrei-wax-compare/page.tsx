@@ -63,7 +63,7 @@ export default function RinreiWaxComparePage() {
             </p>
           </>
         }
-        notice="このページはリンレイ公式の製品ページ（2026年11月3日確認）の性能表と「用途・使えない床」をもとにしています。価格は記載していません。"
+        notice="このページはリンレイ公式の製品ページ（2027年1月1日確認）の性能表と「用途・使えない床」をもとにしています。価格は記載していません。"
         sections={[
           {
             heading: "13製品の耐久性と使える床",
@@ -73,6 +73,60 @@ export default function RinreiWaxComparePage() {
               rows,
               caption: "乾燥時間はいずれも約30分（公式の性能表）。種類はいずれも水性（樹脂系）。",
             },
+          },
+          {
+            heading: "13製品の成分と容量",
+            tone: "amber",
+            table: {
+              head: ["製品名", "合成樹脂の種類", "容量"],
+              rows: [
+                ["オール", "アクリル樹脂", "500mL・1L・4L"],
+                ["オールプレミアム", "アクリル樹脂、ウレタン樹脂", "500mL・1L"],
+                ["防水タフコート", "アクリル樹脂、ウレタン樹脂", "1L"],
+                ["ECO", "アクリル樹脂", "1L"],
+                ["高光沢樹脂ワックス", "アクリル樹脂", "500mL・1L"],
+                ["ハイプロテクトワックス", "アクリル樹脂、ウレタン樹脂", "500mL・1L"],
+                ["スーパーグロス", "アクリル樹脂", "500mL・1L"],
+                ["ウルトラタフコート", "アクリル樹脂、ウレタン樹脂", "500mL・1L"],
+                ["フローリング専用ワックス", "アクリル樹脂", "500mL・1L・4L"],
+                ["フローリング専用ワックス つやなし", "アクリル樹脂、ウレタン樹脂", "1L"],
+                ["スタイルコート（ダーク・ライト）", "ウレタン樹脂を配合したアクリル樹脂ベース", "500mL・1L"],
+                ["ノンブライト", "アクリル樹脂、ウレタン樹脂", "500mL"],
+                ["ハイテクフローリングコート", "アクリル樹脂、ウレタン樹脂", "1L"],
+              ],
+              caption: "リンレイの各製品ページの「成分」「正味量」「特長」をもとに、当サイトが整理しました。",
+            },
+            after: [
+              "塗れる広さの目安は、どの製品も500mLで約30畳分、1Lで約60畳分です。4Lのある製品は約240畳分とされています。初めて塗るときは2回塗るため、必要な量は2倍で計算します。たとえば12畳の部屋に初めて塗る場合は24畳分で、500mL1本で足りる計算です。",
+            ],
+          },
+          {
+            heading: "乾燥時間と、乾きにくい条件",
+            list: [
+              "乾いたかどうかは、手で触ってベタつかないことで確かめます。リンレイは、乾燥時間をおよそ30分〜1時間としています。",
+              "2回塗るときは、1回目の膜がしっかり乾いてから塗り重ねます。乾燥が足りないと、ツヤが出なかったり、1回目の膜のツヤが下がったりすることがあります。",
+              "室温が10℃以下、または湿度が85％以上のときは、使用を避けます。冬や雨の日は乾きが悪くなります。",
+              "室温が30℃以上のときや、日光で床が熱くなっているときは、塗っている途中で乾き始めてムラになることがあるため、できるだけ避けます。",
+              "「防水タフコート」は、塗ってから3時間以上たつまで水がかからないようにします。",
+            ],
+          },
+          {
+            heading: "「オール」と「フローリング専用ワックス」の違い",
+            table: {
+              head: ["項目", "オール", "フローリング専用ワックス"],
+              rows: [
+                ["使える床", "樹脂塗装の木製床、ビニール製の床", "樹脂塗装の木製床だけ"],
+                ["耐久性", "約6ヶ月", "約1年"],
+                ["膜の性質", "いろいろな床材に合うよう、比較的柔らかい膜", "硬い木材の表面に合わせた、硬い膜"],
+                ["耐水性", "—", "オールより高い設計"],
+                ["滑りにくさ", "—", "オールより滑りにくい"],
+                ["UV塗装の床", "一部の床に使える。床材ごとの確認が必要", "対応"],
+              ],
+              caption: "リンレイの製品ページと、よくある質問をもとに当サイトが整理しました。",
+            },
+            after: [
+              "水がかかる場所だけ「防水タフコート」にするなど、樹脂ワックス同士であれば部屋の中で塗り分けることもできます。成分の異なるワックスを混ぜて使うことはできません。",
+            ],
           },
           {
             heading: "選ぶときの見方",
@@ -125,13 +179,21 @@ export default function RinreiWaxComparePage() {
           { href: "/know/vinyl-tile-wax/", label: "フロアタイルのワックス" },
         ]}
         sources={[
-          { label: "株式会社リンレイ「ワックス」家庭用製品一覧", href: "https://www.rinrei.co.jp/home_care/wax/", checked: "2026年11月3日" },
-          { label: "株式会社リンレイ「オール」", href: "https://www.rinrei.co.jp/home_care/wax/02/all.html", checked: "2026年11月3日" },
-          { label: "株式会社リンレイ「ウルトラタフコート」", href: "https://www.rinrei.co.jp/home_care/wax/02/ultra_tough.html", checked: "2026年11月3日" },
-          { label: "株式会社リンレイ「フローリング専用ワックス」", href: "https://www.rinrei.co.jp/home_care/wax/02/flooring_wax.html", checked: "2026年11月3日" },
-          { label: "株式会社リンレイ「フローリング専用ワックス つやなし」", href: "https://www.rinrei.co.jp/home_care/wax/02/flooring_wax_tsuyanashi.html", checked: "2026年11月3日" },
-          { label: "株式会社リンレイ「ハイテクフローリングコート」", href: "https://www.rinrei.co.jp/home_care/wax/02/high-tech_flooring.html", checked: "2026年11月3日" },
-          { label: "株式会社リンレイ「ワックス製品について」のよくある質問", href: "https://www.rinrei.co.jp/home_care/question/", checked: "2026年11月3日" },
+          { label: "株式会社リンレイ「ワックス」家庭用製品一覧", href: "https://www.rinrei.co.jp/home_care/wax/", checked: "2027年1月1日" },
+          { label: "株式会社リンレイ「オール」", href: "https://www.rinrei.co.jp/home_care/wax/02/all.html", checked: "2027年1月1日" },
+          { label: "株式会社リンレイ「オールプレミアム」", href: "https://www.rinrei.co.jp/home_care/wax/02/allpremium.html", checked: "2027年1月1日" },
+          { label: "株式会社リンレイ「防水タフコート」", href: "https://www.rinrei.co.jp/home_care/wax/02/bousui_tough.html", checked: "2027年1月1日" },
+          { label: "株式会社リンレイ「ECO」", href: "https://www.rinrei.co.jp/home_care/wax/02/eco.html", checked: "2027年1月1日" },
+          { label: "株式会社リンレイ「高光沢樹脂ワックス」", href: "https://www.rinrei.co.jp/home_care/wax/02/koutaku.html", checked: "2027年1月1日" },
+          { label: "株式会社リンレイ「ハイプロテクトワックス」", href: "https://www.rinrei.co.jp/home_care/wax/02/high_protect.html", checked: "2027年1月1日" },
+          { label: "株式会社リンレイ「スーパーグロス」", href: "https://www.rinrei.co.jp/home_care/wax/02/super_gloss.html", checked: "2027年1月1日" },
+          { label: "株式会社リンレイ「スタイルコート」", href: "https://www.rinrei.co.jp/home_care/wax/02/stylecoat.html", checked: "2027年1月1日" },
+          { label: "株式会社リンレイ「ノンブライト」", href: "https://www.rinrei.co.jp/home_care/wax/02/non_bright.html", checked: "2027年1月1日" },
+          { label: "株式会社リンレイ「ウルトラタフコート」", href: "https://www.rinrei.co.jp/home_care/wax/02/ultra_tough.html", checked: "2027年1月1日" },
+          { label: "株式会社リンレイ「フローリング専用ワックス」", href: "https://www.rinrei.co.jp/home_care/wax/02/flooring_wax.html", checked: "2027年1月1日" },
+          { label: "株式会社リンレイ「フローリング専用ワックス つやなし」", href: "https://www.rinrei.co.jp/home_care/wax/02/flooring_wax_tsuyanashi.html", checked: "2027年1月1日" },
+          { label: "株式会社リンレイ「ハイテクフローリングコート」", href: "https://www.rinrei.co.jp/home_care/wax/02/high-tech_flooring.html", checked: "2027年1月1日" },
+          { label: "株式会社リンレイ「ワックス製品について」のよくある質問", href: "https://www.rinrei.co.jp/home_care/question/", checked: "2027年1月1日" },
           { label: "永大産業（EIDAI）「木質フローリング快適生活マニュアル」（PDF）", href: "https://www.eidai.com/contact/oteire/pdf/K1892609.pdf", checked: "2026年11月3日" },
         ]}
       />

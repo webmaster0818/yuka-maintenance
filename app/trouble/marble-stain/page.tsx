@@ -45,7 +45,7 @@ export default function MarbleStainPage() {
             <p>花王は、自社の住まいの洗剤について「天然大理石にご使用をおすすめできる製品はありません」と案内しています。乾拭きで変わらないシミは、石材を扱う業者への相談が確実です。</p>
           </>
         }
-        notice={`このページは天然の大理石の床を対象に、石材の販売会社（タイルライフ・関ヶ原石材）、花王、DAIKENの公式ページ（いずれも${CHECKED}確認）をもとにしています。`}
+        notice={`このページは天然の大理石の床を対象に、石材の販売会社（タイルライフ・関ヶ原石材）、花王、DAIKENの公式ページ（いずれも${CHECKED}確認）と、リンレイの製品ページ（2027年1月1日確認）をもとにしています。`}
         sections={[
           {
             heading: "シミに見える症状の見分け方",
@@ -85,6 +85,26 @@ export default function MarbleStainPage() {
               ],
               caption: "洗剤の名称は、各社が大理石への使用について案内している製品です。",
             },
+          },
+          {
+            heading: "ツヤのない大理石に、石床用のワックスを塗る場合",
+            paras: [
+              "リンレイの「石床用樹脂ワックス」は、汚れや泥を付きにくくするための製品で、ツヤのない大理石・御影石などの天然石に使えます。塗る前に床の汚れを落とし、よく乾かします。",
+            ],
+            table: {
+              head: ["項目", "リンレイ「石床用樹脂ワックス」の案内"],
+              rows: [
+                ["使える場所", "屋内の玄関やテラスの床。直接雨があたる所、水が流れ込む所には塗らない"],
+                ["使えない石・タイル", "鏡面仕上げの天然石、ツヤのある磁器タイル、テラコッタタイル、特殊な表面仕上げの石"],
+                ["使う量", "1㎡あたり約30mL。1Lで天然石は約30畳分"],
+                ["塗る回数", "初めては2回、2回目以降は1回"],
+                ["乾燥時間・耐久性", "約30分・約6ヶ月"],
+                ["塗ったあとの手入れ", "ふだんは掃き掃除。アルコールや薬剤、食器用洗剤が付くとツヤが落ちる場合がある"],
+              ],
+            },
+            after: [
+              "石の種類によって、質感が変わったり密着しなかったりすることがあります。リンレイは、目立たない所で試してから使うよう案内しています。",
+            ],
           },
           {
             heading: "大理石のシミやすさは石の種類で変わる",
@@ -136,7 +156,7 @@ export default function MarbleStainPage() {
           { label: "関ヶ原石材「大理石と御影石の違いってなに？」", href: "https://www.sekistone.com/column/stonecolumn/791/", checked: CHECKED },
           { label: "関ヶ原石材「ライムストーンってどんな石？」", href: "https://www.sekistone.com/column/stonecolumn/1603/", checked: CHECKED },
           { label: "DAIKEN 建築用語集「大理石」", href: "https://www.daiken.jp/buildingmaterials/glossary/materials/marble/", checked: CHECKED },
-          { label: "リンレイ「石床用樹脂ワックス」", href: "https://www.rinrei.co.jp/home_care/wax/05/ishiyuka.html", checked: CHECKED },
+          { label: "リンレイ「石床用樹脂ワックス」", href: "https://www.rinrei.co.jp/home_care/wax/05/ishiyuka.html", checked: "2027年1月1日" },
         ]}
       />
     </>

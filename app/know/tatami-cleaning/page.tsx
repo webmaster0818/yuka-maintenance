@@ -48,7 +48,7 @@ export default function TatamiCleaningPage() {
             <p>洗剤を使う場合は、花王の製品では「マイペット」「かんたんマイペット」が畳に使えます。アルカリ性の洗剤と重曹は、畳が変色するため使えません。</p>
           </>
         }
-        notice={`このページは、い草（イグサ）の畳を対象に、ダスキン・花王・DAIKENの公式ページ（いずれも${CHECKED}確認）をもとにしています。畳表の素材が分からない場合は、畳店や住宅会社に確認してください。`}
+        notice={`このページは、い草（イグサ）の畳を対象に、ダスキン・花王・DAIKENの公式ページ（いずれも${CHECKED}確認）と、名古屋市のダニの案内（2027年1月1日確認）をもとにしています。畳表の素材が分からない場合は、畳店や住宅会社に確認してください。`}
         sections={[
           {
             heading: "ふだんの掃除の手順",
@@ -99,7 +99,20 @@ export default function TatamiCleaningPage() {
             paras: [
               "畳にたまったホコリや髪の毛は、ダニが増える原因になります。DAIKENは、こまめに掃除機をかけることに加え、天日干しか、布団乾燥機などの60℃以上の熱風を使う方法を紹介しています。布団乾燥機は畳の上に置き、掛け布団などをかぶせて使います。",
               "畳を上げたときは、床板のホコリも掃除機で吸い取ります。",
+              "名古屋市は、ダニが増える条件と、室内での減らし方を次のように案内しています。",
             ],
+            table: {
+              head: ["項目", "名古屋市の案内"],
+              rows: [
+                ["増えやすい温度・湿度", "25〜28℃、湿度65〜85％"],
+                ["エサになるもの", "フケ、アカ、カビ、食べ物のカスなど"],
+                ["掃除機をかけるとき", "長時間閉め切った後や寝る前に、ゆっくり丁寧にかける。掃除機の中のごみは早めに捨てる"],
+                ["見落としやすい場所", "部屋の隅、タンスの裏、棚の上"],
+                ["乾燥・熱", "部屋の風通しをよくし、畳を日光に干す。60℃以上で死ぬため、畳の熱乾燥も有効"],
+                ["新しい畳", "かゆみの原因になるツメダニが、新築後2〜3年の家や新しい畳などで大量に発生することがある。被害は8〜9月に集中する"],
+              ],
+              caption: "名古屋市「ダニ 見えない相手にご用心」をもとに当サイトが要約しました。",
+            },
             note: (
               <>
                 和紙や樹脂の畳は手入れの方法が異なります。<Link href="/know/tatami-care/" className="underline">和紙畳・樹脂畳のお手入れ</Link>をご覧ください。飲み物などをこぼした場合は<Link href="/trouble/tatami-stain/" className="underline">畳のシミの取り方</Link>で説明しています。
@@ -125,6 +138,7 @@ export default function TatamiCleaningPage() {
           { label: "花王 製品Q&A「畳のふきそうじに使える洗剤は？」", href: "https://www.kao.com/jp/qa/detail/16562/", checked: CHECKED },
           { label: "DAIKEN「正しい畳の掃除の仕方とは？」", href: "https://www.daiken.jp/buildingmaterials/tatami/columnipe/007/", checked: CHECKED },
           { label: "DAIKEN「畳のカビがひどい！ 原因と効果的なカビ掃除の方法、予防対策」", href: "https://www.daiken.jp/buildingmaterials/tatami/columnipe/003/", checked: CHECKED },
+          { label: "名古屋市「ダニ 見えない相手にご用心」", href: "https://www.city.nagoya.jp/kenkofukushi/eisei/1014926/1015240/1015241/1015246.html", checked: "2027年1月1日" },
         ]}
       />
     </>
