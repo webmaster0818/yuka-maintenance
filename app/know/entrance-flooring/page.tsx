@@ -2,6 +2,8 @@ import Link from "next/link";
 import KnowArticle from "@/app/components/KnowArticle";
 
 const CHECKED = "2026年12月15日";
+// 国の補助の受付終了と2027年の予算案を確認した日
+const STATUS_CHECKED = "2027年1月1日";
 
 const faqs = [
   {
@@ -18,7 +20,7 @@ const faqs = [
   },
   {
     q: "上がり框の段差を小さくする工事に補助金は出ますか？",
-    a: "みらいエコ住宅2026事業のバリアフリー改修では、上がりかまちの段差を小さくする工事が段差解消に含まれ、補助額は8,400円/戸です。交付申請は遅くとも2026年12月31日までで、2027年1月1日以降、リフォームの追加受付は行わないとされています（2026年12月25日確認）。ほかの工事との組み合わせなどの条件があります。",
+    a: "国のみらいエコ住宅2026事業は、上がりかまちの段差を小さくする工事を段差解消（8,400円/戸）の対象に含めていましたが、リフォームの受付は2026年12月31日で終了しました（2027年1月1日確認）。要支援・要介護の認定を受けた方は、介護保険の住宅改修で段差の解消が支給の対象になります。工事の前に市区町村への申請が必要です。",
   },
 ];
 
@@ -48,7 +50,7 @@ export default function EntranceFlooringPage() {
             <p>タイルの土間は、はがさずに上から新しいタイルを張る工法があります。LIXILは、玄関の内と外を合わせた床6平米程度の場合、<strong>1日で施工が完了する</strong>目安を示しています。滑りにくさと段差もあわせて確認します。</p>
           </>
         }
-        notice="このページは、DAIKENの建築用語集、LIXILの公式サイト、国土交通省・厚生労働省の資料（いずれも2026年12月15日確認）をもとに、当サイトが整理したものです。工法や補助の可否は住宅の条件によって異なるため、施工会社と制度の窓口にご確認ください。"
+        notice="このページは、DAIKENの建築用語集、LIXILの公式サイト、国土交通省・厚生労働省の資料（2026年12月15日確認。国の補助の受付状況は2027年1月1日確認）をもとに、当サイトが整理したものです。工法や補助の可否は住宅の条件によって異なるため、施工会社と制度の窓口にご確認ください。"
         sections={[
           {
             heading: "玄関の土間（たたき）に使われる床材",
@@ -101,17 +103,17 @@ export default function EntranceFlooringPage() {
             note: (<>室内側の床材は<Link href="/know/flooring-types/" className="underline">フローリングの種類</Link>、張り替えの費用は<Link href="/know/flooring-replacement/" className="underline">フローリング張り替えの費用</Link>で確認できます。</>),
           },
           {
-            heading: "玄関の床で使える補助・給付",
+            heading: "玄関の床に関わる補助・給付",
             tone: "green",
             table: {
               head: ["制度", "玄関の床に関わる対象工事", "金額"],
               rows: [
-                ["みらいエコ住宅2026事業（国の補助）", "玄関や居室などと、これらを結ぶ経路の床の段差を解消する工事。上がりかまちの段差を小さくする工事を含む。工事を伴わない踏み台・スロープなどの据え置きは対象外", "段差解消 8,400円/戸"],
+                ["みらいエコ住宅2026事業（国・受付終了）", "玄関や居室などと、これらを結ぶ経路の床の段差を解消する工事。上がりかまちの段差を小さくする工事を含む。工事を伴わない踏み台・スロープなどの据え置きは対象外", "段差解消 8,400円/戸"],
                 ["介護保険の住宅改修", "要支援・要介護の人の住まいの段差の解消、滑りの防止などのための床材の変更", "支給限度基準額20万円（厚生労働省の資料では9割・上限18万円の支給と説明）"],
               ],
-              caption: "みらいエコ住宅2026事業「バリアフリー改修」、厚生労働省「介護保険における住宅改修」によります。みらいエコ住宅2026事業の交付申請は遅くとも2026年12月31日まで（予算の上限に達した場合はその時点まで。リフォームは2027年1月1日以降の追加受付なし。2026年12月25日確認）で、ほかの工事との組み合わせなどの条件があります。介護保険は、やむを得ない事情がある場合を除き、工事の前に申請します。",
+              caption: "みらいエコ住宅2026事業「バリアフリー改修」、厚生労働省「介護保険における住宅改修」によります。みらいエコ住宅2026事業のリフォームは、2026年12月31日で交付申請の受付を終了し、追加受付は行わないとされています（2027年1月1日確認）。介護保険は、やむを得ない事情がある場合を除き、工事の前に申請します。",
             },
-            note: (<>申請の条件と上限額は<Link href="/know/floor-reform-subsidy/" className="underline">床リフォームの補助金</Link>にまとめています。</>),
+            note: (<>2027年の国の事業の予算案と介護保険の手続きは<Link href="/know/floor-reform-subsidy/" className="underline">床リフォームの補助金</Link>にまとめています。</>),
           },
           {
             heading: "よくある質問",
@@ -137,7 +139,7 @@ export default function EntranceFlooringPage() {
           { label: "LIXIL「外装床タイル（玄関、ポーチ 等）」", href: "https://www.lixil.co.jp/lineup/tile/exterior_floor/exteriorfloor/", checked: CHECKED },
           { label: "国土交通省「高齢者、障害者等の円滑な移動等に配慮した建築設計標準」付録（PDF）", href: "https://www.mlit.go.jp/jutakukentiku/content/001892120.pdf", checked: CHECKED },
           { label: "みらいエコ住宅2026事業「バリアフリー改修【リフォーム】」", href: "https://mirai-eco2026.mlit.go.jp/reform/point6.html", checked: CHECKED },
-          { label: "みらいエコ住宅2026事業 公式サイト", href: "https://mirai-eco2026.mlit.go.jp/", checked: CHECKED },
+          { label: "みらいエコ住宅2026事業 公式サイト", href: "https://mirai-eco2026.mlit.go.jp/", checked: STATUS_CHECKED },
           { label: "厚生労働省「介護保険における住宅改修」（PDF）", href: "https://www.mhlw.go.jp/general/seido/toukatsu/suishin/dl/07.pdf", checked: CHECKED },
           { label: "永大産業「木質フローリング快適生活マニュアル」（PDF）", href: "https://www.eidai.com/contact/oteire/pdf/K1892609.pdf", checked: CHECKED },
         ]}
