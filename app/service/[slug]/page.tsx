@@ -4,6 +4,7 @@ import services from "@/data/services.json";
 import Link from "next/link";
 import RelatedKnow from "@/app/components/RelatedKnow";
 import DaikenCoatingNotice from "@/app/components/DaikenCoatingNotice";
+import StrippingWashDetail, { StrippingWashSources } from "@/app/components/StrippingWashDetail";
 
 const relatedKnow: Record<string, { href: string; label: string }[]> = {
   wax: [
@@ -91,7 +92,7 @@ export default async function ServicePage({
         {/* Header */}
         <div className="bg-gradient-to-br from-[#92400E] to-[#78350F] text-white rounded-2xl p-8 mb-6">
           <h1 className="text-3xl font-bold mb-3">{service.name}</h1>
-          <p className="text-[#FDE68A] text-lg mb-4">{service.shortDescription}</p>
+          <p className="text-[#FDE68A] text-lg mb-4">{service.slug === "stripping-wash" ? "塗り重ねたワックスを剥離剤で取り除き、塗り直す清掃" : service.shortDescription}</p>
           <div className="flex flex-wrap gap-4 text-sm">
             <div className="bg-white/10 rounded-lg px-4 py-2">
               <div className="text-[#FDE68A] text-xs">費用</div>
@@ -153,6 +154,8 @@ export default async function ServicePage({
           </div>
         </div>
 
+        {service.slug === "stripping-wash" && <StrippingWashDetail />}
+
         <div className="grid md:grid-cols-2 gap-6 mb-8">
           {/* Merits */}
           <div className="bg-[#059669]/5 border border-[#059669]/20 rounded-xl p-5">
@@ -211,6 +214,8 @@ export default async function ServicePage({
           </Link>
           <p className="text-xs text-[#92400E] mt-3 font-medium">※当サイトはPR・広告を含みます</p>
         </div>
+
+        {service.slug === "stripping-wash" && <StrippingWashSources />}
 
         <RelatedKnow items={relatedKnow[service.slug] ?? []} />
 

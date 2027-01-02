@@ -48,7 +48,7 @@ export default function HightechFlooringCoatPage() {
             </p>
           </>
         }
-        notice="このページはリンレイ公式の製品ページと、各床材メーカーの公式の案内（いずれも2026年11月1日確認）をもとにしています。価格は公式の製品ページに掲載がないため記載していません。"
+        notice="このページはリンレイ公式の製品ページと、各床材メーカーの公式の案内（2026年11月1日確認）、リンレイのよくある質問（2027年1月2日確認）をもとにしています。価格は公式の製品ページに掲載がないため記載していません。"
         sections={[
           {
             heading: "製品の概要",
@@ -80,6 +80,21 @@ export default function HightechFlooringCoatPage() {
             },
             after: [
               "リンレイは特長として、UV塗装・鏡面塗装のフローリングにも高密着性・高耐水性を発揮すること、ワックス皮膜が抗菌性を発揮すること、ウレタン樹脂の配合でキズ・シミ・汚れから保護することを挙げています。",
+            ],
+          },
+          {
+            heading: "一般的な樹脂ワックスとの違い（UV塗装の床の場合）",
+            table: {
+              head: ["比べる点", "一般的な製品", "この製品"],
+              rows: [
+                ["UV塗装の床への密着", "塗ることはできるが、密着しづらいことがある", "密着性・耐水密着性を大幅に改善した製品"],
+                ["水がかかったとき", "はがれたり、白く濁ったりすることがある。水がかからないようマットなどで防ぐ", "一般的な樹脂ワックスより水に対する密着性を高めている"],
+                ["塗る前の確認", "使える床を製品の表示で確認する", "一部の床材には密着しないものもあるため、床材メーカーに確認してから使う"],
+              ],
+              caption: "リンレイのよくある質問をもとに、当サイトが整理した表です。",
+            },
+            after: [
+              "リンレイは、室温が10℃以下、湿度が85％以上、室内の温度が30℃以上になるときのワックスがけを避けるよう案内しています。厚塗りをすると、ムラになりやすく、乾くのに時間がかかり、耐久性のない膜になることがあるとしています。",
             ],
           },
           {
@@ -140,6 +155,7 @@ export default function HightechFlooringCoatPage() {
         ]}
         sources={[
           { label: "リンレイ「ハイテクフローリングコート」（家庭用製品）", href: "https://www.rinrei.co.jp/home_care/wax/02/high-tech_flooring.html", checked: "2026年11月1日" },
+          { label: "リンレイ「ワックス製品について」のよくある質問", href: "https://www.rinrei.co.jp/home_care/question/", checked: "2027年1月2日" },
           { label: "永大産業（EIDAI）「フローリングワックス対応一覧」", href: "https://www.eidai.com/product/flooring/index3.html", checked: "2026年11月1日" },
           { label: "朝日ウッドテック公式サイト「フリーワックス」", href: "https://www.woodtec.co.jp/maintenance/index04/", checked: "2026年11月1日" },
           { label: "株式会社ノダ「床材についてのよくあるご質問」", href: "https://www.noda-co.jp/support/faq/floor/", checked: "2026年11月1日" },
