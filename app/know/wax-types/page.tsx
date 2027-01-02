@@ -8,41 +8,50 @@ export const metadata = {
     "水性樹脂ワックスは、合成樹脂を主成分とし水に溶かしたり乳化させたりしたワックスで、容器の種類の欄に「水性（樹脂系）」と表示されます。水性・乳化性・油性の違いを家庭用品品質表示法の規程で確認し、使う種類は床材メーカーの指定で選びます。",
 };
 
-const glossTable: [string, string][] = [
+const waxKinds: [string, string, string][] = [
+  ["塗る床", "樹脂塗装された床", "塗装のない素材（塗装された面には使えない）"],
+  ["しくみ", "表面に膜を張る", "素材にロウをすり込ませる"],
+  ["仕上げ", "塗って乾かす（「オール」はから拭き不要）", "乾燥後にカラ拭きし、ロウを平らに磨いてツヤを出す"],
+  ["滑り", "床材によるものの、概ね塗れば滑りにくくなる", "残ったロウ分が流動して滑りやすくなる。階段には塗らない"],
+];
+
+const glossTable: [string, string, string][] = [
   [
-    "つや出し（光沢）",
-    "光を強く反射する仕上がりを指す表記です。反射が強いほど、細かな傷やムラも目に入りやすくなります。",
+    "ツヤを出す（オール）",
+    "フローリング床（樹脂塗装された木製の床）、ビニール製の床",
+    "油加工された床、ロウタイプのワックスを使用した床、塗装されていない木床、石床など",
   ],
   [
-    "半つや",
-    "光沢を抑えた中間の仕上がりを指す表記です。つや出しとつや消しの中間として案内されることが多い区分です。",
-  ],
-  [
-    "つや消し（マット）",
-    "反射を抑えた落ち着いた仕上がりを指す表記です。もとの床材の質感を変えたくない場合に選ばれます。",
-  ],
-  [
-    "表記は製品ごとの相対的なもの",
-    "同じ「半つや」でもメーカーや製品によって見え方が異なります。言葉だけでそろえず、実物やサンプルで確認するのが確実です。",
+    "つやを抑える（フローリング専用ワックス つやなし）",
+    "ツヤ消しタイプのフローリング床（樹脂塗装された低光沢の木製床）",
+    "元々ツヤのある床、ツヤ出しを目的とした一般的なワックスが塗られた床、ビニール製の床、油加工された床など",
   ],
 ];
 
 const mismatches = [
   {
-    t: "床材がワックスを想定していない",
-    b: "表面にあらかじめ保護層のある製品など、メーカーがワックスを推奨していない床材があります。種類を選ぶ前に、そもそも塗ってよい床かを確かめる必要があります。",
+    t: "油加工された床に樹脂ワックスを塗る",
+    b: "油加工された床とは、オイルステインやロウ仕上げなどの床です。「オール」も「フローリング専用ワックス つやなし」も、使えない床に挙げています。",
   },
   {
-    t: "既存の膜と新しい膜の相性",
-    b: "すでに別のワックスが塗られている床に異なる種類を重ねると、密着せずにムラやはがれが出ることがあります。何が塗られているか分からない場合は、その旨を業者に伝えてください。",
+    t: "ロウワックスと樹脂ワックスを重ねる",
+    b: "性質が異なるため、どちらが上でも重ねて塗れません。樹脂ワックスを塗った床では、先に樹脂ワックスをはがします。",
   },
   {
-    t: "水分に弱い床材への施工",
-    b: "水性の製品は水分を含みます。水分に弱い床材や、継ぎ目から水が入りやすい床では、施工の可否と方法を事前に確認します。",
+    t: "UV塗装の床に一般的な樹脂ワックスを塗る",
+    b: "密着しづらいことがあり、特に水がかかる場所では、はがれたり白く濁ったりすることがあります。UV塗装に対応した製品でも密着しない床材があるため、床材メーカーに確認します。",
   },
   {
-    t: "屋外・半屋外との取り違え",
-    b: "ベランダや土間など、屋内用として案内されていない場所に屋内用の製品を使うと、想定どおりの結果になりません。使用場所の指定を確認してください。",
+    t: "塗装のない白木に樹脂ワックスを塗る",
+    b: "白木は水分を吸うと表面が毛羽立つことがあります。樹脂ワックスは表面に膜を張って風合いが変わるため、白木には使えません。",
+  },
+  {
+    t: "違うワックスを混ぜる",
+    b: "成分が異なるワックスを混ぜると、白くなったりムラになったりします。",
+  },
+  {
+    t: "別のメーカーの樹脂ワックスを重ねる",
+    b: "樹脂ワックス同士でも、メーカーが違うと、ワックス本来の効果が出ない場合があります。",
   },
 ];
 
@@ -68,13 +77,23 @@ const faqs = [
     q: "フローリングにはどの種類のワックスを使えばよいですか？",
     a: "床材メーカーの指定に従います。パナソニックは同社の木質床材について水性樹脂タイプを用意し、ロウタイプ・油性タイプは使わないよう案内しています。ワックス不要・ワックス禁止の床材もあるため、まず品番で塗ってよい床かを確認してください。",
   },
+  {
+    q: "水性ワックスはすべて樹脂ワックスですか？",
+    a: "水性でも、ロウワックスの場合があります。リンレイは、ロウワックスに水性・油性・乳化性があるとしています（2027年1月2日確認）。樹脂ワックスは、種類の欄に「水性（樹脂系）」のように「樹脂系」と書かれています。",
+  },
+  {
+    q: "油加工された床とは何ですか？",
+    a: "オイルステインやロウ仕上げなどの床です。リンレイは、樹脂ワックスの「オール」の使えない床に、油加工された床を挙げています（2027年1月2日確認）。",
+  },
 ];
 
 const sources = [
   { label: "消費者庁「雑貨工業品品質表示規程（三十 住宅用又は家具用のワックス）」", href: "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_07/item_030.html", checked: "2026年12月9日" },
   { label: "パナソニック「木質床材・フローリングのお手入れ（お掃除）」", href: "https://sumai.panasonic.jp/support/care/floor/01/", checked: "2026年12月9日" },
   { label: "東リ 床材FAQ「複層ビニル床タイルのメンテナンスでは、ワックスが必要でしょうか」", href: "https://www.toli.co.jp/faq/floor/32.html", checked: "2026年11月13日" },
-  { label: "株式会社リンレイ「オール」", href: "https://www.rinrei.co.jp/home_care/wax/02/all.html", checked: "2026年12月17日" },
+  { label: "株式会社リンレイ「オール」", href: "https://www.rinrei.co.jp/home_care/wax/02/all.html", checked: "2027年1月2日" },
+  { label: "株式会社リンレイ「フローリング専用ワックス つやなし」", href: "https://www.rinrei.co.jp/home_care/wax/02/flooring_wax_tsuyanashi.html", checked: "2027年1月2日" },
+  { label: "株式会社リンレイ「ワックス製品について」のよくある質問", href: "https://www.rinrei.co.jp/home_care/question/", checked: "2027年1月2日" },
 ];
 
 const faqLd = {
@@ -130,13 +149,13 @@ export default function WaxTypesPage() {
             フローリングに使える種類は、床材メーカーの指定で決まります。たとえばパナソニックは、同社の木質床材にワックスをかける場合は水性樹脂タイプを用意し、ロウタイプ・油性タイプは使わないよう案内しています。東リは、ワックスの塗布を推奨する複層ビニル床タイルについて、メーカー推奨品以外でもビニル床材用の樹脂ワックスであれば使用できるとしています。種類を選ぶ前に、お使いの床材の取扱説明書やメーカーの案内を確認してください。
           </p>
           <p className="text-[#57534E] leading-relaxed">
-            このページでは、表示の規程にもとづく3種類の違い、床材との組み合わせで起きやすい行き違い、製品表示で確認する項目を整理します。
+            このページでは、表示の規程にもとづく3種類の違い、樹脂ワックスとロウワックスの違い、床材との組み合わせで避けること、製品表示で確認する項目を整理します。
           </p>
         </div>
 
         <div className="bg-amber-50 border border-amber-200 rounded-lg px-4 py-3 text-sm text-amber-900 mb-8">
           <strong>先に前提:</strong>{" "}
-          ここで扱うのは一般的な分類の考え方です。実際の性能・使用方法・適合する床材は製品ごとに異なります。持ちや乾燥の目安も、製品や条件によって変わります。必ず製品の表示とメーカーの案内、施工する業者の説明で確認してください。
+          性能・使用方法・適合する床材は製品ごとに異なります。持ちや乾燥の目安も、製品や条件によって変わります。必ず製品の表示とメーカーの案内、施工する業者の説明で確認してください。
         </div>
 
         {/* H2-1 */}
@@ -174,6 +193,36 @@ export default function WaxTypesPage() {
           </p>
         </div>
 
+        {/* H2-2a */}
+        <div className="bg-white border border-[#D6D3D1] rounded-xl p-5 mb-6">
+          <h2 className="text-lg font-bold text-[#1C1917] mb-3">
+            樹脂ワックスとロウワックスの違い
+          </h2>
+          <p className="text-sm text-[#57534E] leading-relaxed mb-3">
+            リンレイは、床用ワックスを樹脂ワックスとロウワックスに分けて説明しています。ロウワックスには水性・油性・乳化性があるため、「水性」と書かれているだけでは樹脂ワックスとは限りません。「樹脂系」の表示を確かめます。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm">
+              <thead className="bg-[#FFFBEB] border-b border-[#D6D3D1]">
+                <tr>
+                  <th className="text-left px-3 py-2 font-bold text-[#1C1917] whitespace-nowrap">項目</th>
+                  <th className="text-left px-3 py-2 font-bold text-[#1C1917]">樹脂ワックス</th>
+                  <th className="text-left px-3 py-2 font-bold text-[#1C1917]">ロウワックス</th>
+                </tr>
+              </thead>
+              <tbody>
+                {waxKinds.map(([a, b, c], i) => (
+                  <tr key={a} className={`border-b border-[#F0ECE8] ${i % 2 === 0 ? "bg-white" : "bg-[#FAFAF9]"}`}>
+                    <td className="px-3 py-2 font-medium text-[#1C1917] align-top whitespace-nowrap">{a}</td>
+                    <td className="px-3 py-2 text-[#57534E] align-top">{b}</td>
+                    <td className="px-3 py-2 text-[#57534E] align-top">{c}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
         {/* H2-2 */}
         <div className="bg-white border border-[#D6D3D1] rounded-xl p-5 mb-6">
           <h2 className="text-lg font-bold text-[#1C1917] mb-3">
@@ -205,38 +254,40 @@ export default function WaxTypesPage() {
         {/* H2-4 */}
         <div className="bg-white border border-[#D6D3D1] rounded-xl p-5 mb-6">
           <h2 className="text-lg font-bold text-[#1C1917] mb-3">
-            つや表記（つや出し・半つや・つや消し）の読み方
+            つや出しとつや消しの選び方（リンレイの製品の例）
           </h2>
           <p className="text-sm text-[#57534E] leading-relaxed mb-3">
-            製品選びで意見が分かれやすいのが仕上がりのつやです。表記は目安として読み、最終的には実物で確認するのが確実です。
+            つやを抑えるワックスは、どの床にも使えるわけではありません。リンレイの「つやなし」はツヤ消しタイプの床のための製品で、元々ツヤのある床には使えないとしています。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm">
               <thead className="bg-[#FFFBEB] border-b border-[#D6D3D1]">
                 <tr>
-                  <th className="text-left px-3 py-2 font-bold text-[#1C1917] whitespace-nowrap">表記</th>
-                  <th className="text-left px-3 py-2 font-bold text-[#1C1917]">読み方</th>
+                  <th className="text-left px-3 py-2 font-bold text-[#1C1917] ">仕上がり（製品）</th>
+                  <th className="text-left px-3 py-2 font-bold text-[#1C1917]">用途</th>
+                  <th className="text-left px-3 py-2 font-bold text-[#1C1917]">使えない床</th>
                 </tr>
               </thead>
               <tbody>
-                {glossTable.map(([a, b], i) => (
+                {glossTable.map(([a, b, c], i) => (
                   <tr key={a} className={`border-b border-[#F0ECE8] ${i % 2 === 0 ? "bg-white" : "bg-[#FAFAF9]"}`}>
-                    <td className="px-3 py-2 font-medium text-[#1C1917] align-top whitespace-nowrap">{a}</td>
-                    <td className="px-3 py-2 text-[#57534E]">{b}</td>
+                    <td className="px-3 py-2 font-medium text-[#1C1917] align-top">{a}</td>
+                    <td className="px-3 py-2 text-[#57534E] align-top">{b}</td>
+                    <td className="px-3 py-2 text-[#57534E] align-top">{c}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
           <p className="text-xs text-[#78716C] mt-3">
-            業者に依頼する場合は「つやはどうしますか」と聞かれることがあります。希望が固まっていないときは、施工事例の写真を見せてもらい、明るい部屋・暗い部屋それぞれの見え方を確認すると判断しやすくなります。
+            業者に依頼するときは、希望するつやと、今の床のつや、塗ってあるワックスの製品名を伝えてください。
           </p>
         </div>
 
         {/* H2-5 */}
         <div className="bg-white border border-[#D6D3D1] rounded-xl p-5 mb-6">
           <h2 className="text-lg font-bold text-[#1C1917] mb-3">
-            床材との組み合わせで起きやすい行き違い
+            床材との組み合わせで避けること（リンレイの案内）
           </h2>
           <div className="grid md:grid-cols-2 gap-4">
             {mismatches.map((x) => (
@@ -266,7 +317,7 @@ export default function WaxTypesPage() {
             製品表示と業者への確認でそろえておく情報
           </h2>
           <p className="text-sm text-[#374151] leading-relaxed mb-3">
-            自分で製品を選ぶ場合も、業者に任せる場合も、確認する項目は共通しています。次の内容をそろえておくと、後からの手戻りが減ります。
+            自分で製品を選ぶ場合も、業者に任せる場合も、確認する項目は共通しています。
           </p>
           <ul className="space-y-2 text-sm text-[#374151]">
             {labelChecks.map((t) => (
